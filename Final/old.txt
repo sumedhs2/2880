@@ -1,0 +1,316 @@
+#include "AutoDrive.h"
+#include <stdio.h>
+#include <math.h>
+#include "Timer.h"
+#include "lcd.h"
+#include "movement.h"
+#include "scan.h"   // For cy_scan and scan result arrays
+#include "ping.h"   // For ping_Avg
+#include "servo.h"  // For servo_move
+#include "uart-interrupt.h" // For uart_sendStr for debugging
+
+
+// --- Extern global variables from other files ---
+// From scan.c (ensure these are not static in scan.c)
+extern int object_angle_array[180];
+extern float object_distance_array[180];
+extern double object_width_array[180];
+// We will use the return value of cy_scan for num_objects,
+// but if cy_scan updates a global, use that via extern.
+
+// From movement.c (ensure these are not static in movement.c)
+extern volatile bool robot_stuck;
+extern volatile bool bump_stuck;
+
+// --- Autonomous Driving Constants (Tune These Extensively!) ---
+#define FULL_SCAN_START_ANGLE 0
+#define FULL_SCAN_END_ANGLE 180
+#define SCAN_AVG_WIDTH_PARAM 3 // Parameter for your cy_scan's angle_calc for object detection
+
+#define CRITICAL_DISTANCE_CM 25.0       // Obstacle too close, immediate major avoidance
+#define CAUTION_DISTANCE_CM 45.0        // Obstacle warrants caution, may need to turn
+#define SAFE_DISTANCE_CM 70.0           // Generally clear path to this distance
+
+#define FORWARD_INCREMENT_NORMAL_MM 60.0 // How far to move in one step if path seems clear
+
+#define BACKUP_DISTANCE_MM 120.0
+#define AVOIDANCE_TURN_DEG 90.0
+#define RECOVERY_TURN_DEG 135.0
+#define ALIGN_TURN_THRESHOLD_DEG 10 // If alignment needed is more than this, turn
+
+#define PING_FORWARD_ANGLE 90
+#define PING_SAMPLES 3
+
+// --- State Machine ---
+typedef enum {
+    ROBOT_STATE_INIT,
+    ROBOT_STATE_SCANNING,
+    ROBOT_STATE_EVALUATING_SCAN,
+    ROBOT_STATE_ALIGNING_TO_PATH,
+    ROBOT_STATE_MOVING_FORWARD,
+    ROBOT_STATE_PERFORMING_AVOIDANCE,
+    ROBOT_STATE_RECOVERING
+} RobotState_t;
+
+static RobotState_t current_robot_state = ROBOT_STATE_INIT;
+
+// Variables to store scan analysis results
+static int s_num_detected_objects = 0;
+static int s_best_opening_angle_deg = PING_FORWARD_ANGLE;
+static float s_best_opening_distance_cm = 0.0;
+static bool s_critical_obstacle_directly_ahead = false;
+static int s_recovery_attempts = 0;
+
+// Helper function to analyze scan data
+static void analyze_scan_for_best_path(void) {
+    s_critical_obstacle_directly_ahead = false;
+    float closest_critical_dist = 999.0;
+    int i;
+    // 1. Check for critical obstacles directly in front (e.g., 75-105 deg for a 180deg scan with 90 as center)
+    for (i = 0; i < s_num_detected_objects; i++) {
+        if (object_angle_array[i] >= (PING_FORWARD_ANGLE - 15) && object_angle_array[i] <= (PING_FORWARD_ANGLE + 15)) {
+            if (object_distance_array[i] > 0 && object_distance_array[i] < CRITICAL_DISTANCE_CM) {
+                s_critical_obstacle_directly_ahead = true;
+                if (object_distance_array[i] < closest_critical_dist) {
+                    closest_critical_dist = object_distance_array[i];
+                }
+            }
+        }
+    }
+
+    if (s_critical_obstacle_directly_ahead) {
+        uart_sendStr("DEBUG: Critical obstacle directly ahead!\n");
+        s_best_opening_angle_deg = -1; // Signal for default avoidance
+        s_best_opening_distance_cm = closest_critical_dist;
+        return;
+    }
+
+    // 2. If no critical direct obstacle, find best general direction
+    // Candidate angles to PING: Straight, +/-30 deg, +/-60 deg from PING_FORWARD_ANGLE
+    // Ensure angles are within 0-180 servo range
+    int candidate_angles[] = {PING_FORWARD_ANGLE,
+                              (PING_FORWARD_ANGLE - 30 > 0) ? (PING_FORWARD_ANGLE - 30) : 0,
+                              (PING_FORWARD_ANGLE + 30 < 180) ? (PING_FORWARD_ANGLE + 30) : 180,
+                              (PING_FORWARD_ANGLE - 60 > 0) ? (PING_FORWARD_ANGLE - 60) : 0,
+                              (PING_FORWARD_ANGLE + 60 < 180) ? (PING_FORWARD_ANGLE + 60) : 180};
+    // Remove duplicates if PING_FORWARD_ANGLE is near edges, simplified for now
+    int num_candidates = sizeof(candidate_angles) / sizeof(candidate_angles[0]);
+    float candidate_distances[num_candidates];
+
+    int j;
+    uart_sendStr("DEBUG: PINGing candidate angles:\n");
+    for ( i = 0; i < num_candidates; i++) {
+        int angle_to_check = candidate_angles[i];
+        bool path_obstructed_by_scan_object = false;
+
+        // Check if this candidate angle is already known to be blocked by a *close* object from cy_scan
+        for ( j = 0; j < s_num_detected_objects; j++) {
+            if (abs(object_angle_array[j] - angle_to_check) < 15 && // Object is within +/- 15 deg of candidate
+                object_distance_array[j] > 0 &&
+                object_distance_array[j] < (CAUTION_DISTANCE_CM - 5.0)) { // And object is close
+                path_obstructed_by_scan_object = true;
+                candidate_distances[i] = object_distance_array[j]; // Use the known close distance
+                //char dbg_buf[50];
+                //sprintf(dbg_buf, "  Angle %d obstructed by scan obj at %.1f\n", angle_to_check, object_distance_array[j]);
+                //uart_sendStr(dbg_buf);
+                break;
+            }
+        }
+
+        if (!path_obstructed_by_scan_object) {
+            servo_move(angle_to_check);
+            timer_waitMillis(250); // Wait for servo to settle
+            candidate_distances[i] = ping_Avg(angle_to_check, PING_SAMPLES);
+            //char dbg_buf[50];
+            //sprintf(dbg_buf, "  PING @ %d deg: %.1f cm\n", angle_to_check, candidate_distances[i]);
+            //uart_sendStr(dbg_buf);
+        }
+    }
+    servo_move(PING_FORWARD_ANGLE); // Return servo to forward position
+    timer_waitMillis(200);
+
+    // Find the candidate angle with the maximum clear PING distance
+    s_best_opening_distance_cm = 0.0; // Start with no good path
+    s_best_opening_angle_deg = -1;    // Signal no good path found yet
+
+    for (i = 0; i < num_candidates; i++) {
+        if (candidate_distances[i] > s_best_opening_distance_cm) {
+            s_best_opening_distance_cm = candidate_distances[i];
+            s_best_opening_angle_deg = candidate_angles[i];
+        }
+    }
+    // If even the best path is not very good, set angle to -1 to force a more cautious avoidance
+    if (s_best_opening_distance_cm < CAUTION_DISTANCE_CM && s_best_opening_distance_cm > 0) {
+         //char dbg_buf[60];
+         //sprintf(dbg_buf, "DEBUG: Best path (D:%.1fcm @ A:%d) still cautious.\n", s_best_opening_distance_cm, s_best_opening_angle_deg);
+         //uart_sendStr(dbg_buf);
+        // Keep s_best_opening_angle_deg, decision will be made in state machine
+    } else if (s_best_opening_distance_cm <= 0) { // No valid PING distances found or all blocked
+        s_best_opening_angle_deg = -1; // No clear path
+        uart_sendStr("DEBUG: No clear candidate path found from PINGs.\n");
+    } else {
+        //char dbg_buf[60];
+        //sprintf(dbg_buf, "DEBUG: Best path found: D:%.1fcm @ A:%d\n", s_best_opening_distance_cm, s_best_opening_angle_deg);
+        //uart_sendStr(dbg_buf);
+    }
+}
+
+
+void autonomous_mode_init(void) {
+    current_robot_state = ROBOT_STATE_INIT;
+    servo_move(PING_FORWARD_ANGLE); // Point servo forward
+    timer_waitMillis(300);
+    uart_sendStr("Autonomous Mode Initialized.\n");
+}
+
+void autonomous_mode_step_controller(oi_t *sensor_data, oi_t *self) {
+    char lcd_buf[33]; // For 2 lines of LCD
+
+    switch (current_robot_state) {
+        case ROBOT_STATE_INIT:
+            lcd_printf("State: INIT");
+            uart_sendStr("STATE: INIT\n");
+            s_recovery_attempts = 0;
+            robot_stuck = false; // Clear any persistent stuck flags
+            bump_stuck = false;
+            current_robot_state = ROBOT_STATE_SCANNING;
+            break;
+
+        case ROBOT_STATE_SCANNING:
+            lcd_printf("State: SCANNING");
+            uart_sendStr("STATE: SCANNING\n");
+            s_num_detected_objects = cy_scan(FULL_SCAN_START_ANGLE, FULL_SCAN_END_ANGLE, SCAN_AVG_WIDTH_PARAM);
+            // putty_output(s_num_detected_objects); // Ensure putty_output is available or comment out
+            current_robot_state = ROBOT_STATE_EVALUATING_SCAN;
+            break;
+
+        case ROBOT_STATE_EVALUATING_SCAN:
+            lcd_printf("State: EVALUATING");
+            uart_sendStr("STATE: EVALUATING_SCAN\n");
+            analyze_scan_for_best_path(); // This updates global static s_best_opening_angle_deg, etc.
+
+            if (s_critical_obstacle_directly_ahead) {
+                current_robot_state = ROBOT_STATE_PERFORMING_AVOIDANCE;
+            } else if (s_best_opening_angle_deg == -1 || s_best_opening_distance_cm < CAUTION_DISTANCE_CM) {
+                // No good path found or best path is too close/risky
+                current_robot_state = ROBOT_STATE_PERFORMING_AVOIDANCE;
+            } else if (s_best_opening_distance_cm >= SAFE_DISTANCE_CM) {
+                current_robot_state = ROBOT_STATE_ALIGNING_TO_PATH;
+            } else { // Cautious distance, but not critical and a path exists
+                 current_robot_state = ROBOT_STATE_ALIGNING_TO_PATH; // Align then move cautiously
+            }
+            break;
+
+        case ROBOT_STATE_ALIGNING_TO_PATH:
+            sprintf(lcd_buf, "State: ALIGNING\nTarget Ang: %d", s_best_opening_angle_deg);
+            lcd_puts(lcd_buf);
+            uart_sendStr("STATE: ALIGNING_TO_PATH\n");
+
+            int angle_diff = s_best_opening_angle_deg - PING_FORWARD_ANGLE; // Difference from straight ahead
+
+            if (abs(angle_diff) > ALIGN_TURN_THRESHOLD_DEG) {
+                if (angle_diff < 0) { // Target is to the robot's right (servo angle < 90)
+                    //sprintf(lcd_buf, "Turning RIGHT by %d", -angle_diff); lcd_puts(lcd_buf);
+                    turn_right(sensor_data, -angle_diff);
+                } else { // Target is to the robot's left (servo angle > 90)
+                    //sprintf(lcd_buf, "Turning LEFT by %d", angle_diff); lcd_puts(lcd_buf);
+                    turn_left(sensor_data, angle_diff);
+                }
+                // After turning, re-evaluate briefly or assume alignment for next step
+                current_robot_state = ROBOT_STATE_MOVING_FORWARD; // Or ROBOT_STATE_SCANNING for more caution
+            } else {
+                //sprintf(lcd_buf, "Alignment OK"); lcd_puts(lcd_buf);
+                current_robot_state = ROBOT_STATE_MOVING_FORWARD; // Already aligned enough
+            }
+            robot_stuck = false; bump_stuck = false; // Clear flags before moving
+            break;
+
+        case ROBOT_STATE_MOVING_FORWARD:
+            sprintf(lcd_buf, "State: MOVING_FWD\nDist: %.1fcm", s_best_opening_distance_cm);
+            lcd_puts(lcd_buf);
+            uart_sendStr("STATE: MOVING_FORWARD\n");
+
+            // Determine move distance based on confidence
+            float move_dist = FORWARD_INCREMENT_NORMAL_MM;
+            if (s_best_opening_distance_cm < SAFE_DISTANCE_CM && s_best_opening_distance_cm >= CAUTION_DISTANCE_CM) {
+                // If path is only "cautiously" clear, move a shorter distance
+                //move_dist = FORWARD_INCREMENT_SHORT_MM; // Define this constant
+            }
+
+            bump_forward(sensor_data, move_dist, self);
+
+            if (robot_stuck || bump_stuck) {
+                current_robot_state = ROBOT_STATE_RECOVERING;
+            } else {
+                s_recovery_attempts = 0; // Reset recovery attempts on successful move
+                current_robot_state = ROBOT_STATE_SCANNING; // Rescan after successful move
+            }
+            break;
+
+        case ROBOT_STATE_PERFORMING_AVOIDANCE:
+            sprintf(lcd_buf, "State: AVOIDING\nCritAhead:%d", s_critical_obstacle_directly_ahead);
+            lcd_puts(lcd_buf);
+            uart_sendStr("STATE: PERFORMING_AVOIDANCE\n");
+
+            oi_setWheels(0, 0); // Ensure stopped
+            move_backward(sensor_data, BACKUP_DISTANCE_MM);
+
+            if (s_critical_obstacle_directly_ahead || s_best_opening_angle_deg == -1) {
+                uart_sendStr("  Default avoidance turn (Left).\n");
+                turn_left(sensor_data, AVOIDANCE_TURN_DEG);
+            } else {
+                // Turn towards the 's_best_opening_angle_deg' found earlier
+                // This logic should be similar to ALIGNING but as part of avoidance
+                int angle_diff_avoid = s_best_opening_angle_deg - PING_FORWARD_ANGLE;
+                 //char dbg_buf[50];
+                 //sprintf(dbg_buf, "  Turning towards calculated opening: %d\n", s_best_opening_angle_deg);
+                 //uart_sendStr(dbg_buf);
+                if (abs(angle_diff_avoid) > ALIGN_TURN_THRESHOLD_DEG) {
+                     if (angle_diff_avoid < 0) { turn_right(sensor_data, -angle_diff_avoid); }
+                     else { turn_left(sensor_data, angle_diff_avoid); }
+                } else { // If already somewhat aligned to best opening but it was just too close
+                    uart_sendStr("  Slightly aligned to best, but was too close. Default turn.\n");
+                    turn_left(sensor_data, AVOIDANCE_TURN_DEG); // Default turn if best opening is not significantly different
+                }
+            }
+            robot_stuck = false; bump_stuck = false; // Reset flags
+            s_recovery_attempts = 0;
+            current_robot_state = ROBOT_STATE_SCANNING; // Rescan after avoidance
+            break;
+
+        case ROBOT_STATE_RECOVERING:
+            lcd_printf("State: RECOVERING");
+            uart_sendStr("STATE: RECOVERING\n");
+            // handle_collision or cliff should have already backed up and turned.
+            // This state is for additional logic if simple recovery isn't enough.
+            if (s_recovery_attempts < 2) {
+                //char dbg_buf[40];
+                //sprintf(dbg_buf, "  Recovery Attempt: %d\n", s_recovery_attempts + 1);
+                //uart_sendStr(dbg_buf);
+
+                oi_setWheels(0, 0); // Ensure stopped
+                move_backward(sensor_data, BACKUP_DISTANCE_MM / 1.5); // Extra backup
+                // Try turning in the opposite direction of the last major turn or a wider one
+                turn_right(sensor_data, RECOVERY_TURN_DEG);
+                s_recovery_attempts++;
+            } else {
+                uart_sendStr("  Multiple recovery attempts failed. Halting.\n");
+                lcd_printf("RECOVERY FAIL\nHALTED");
+                oi_setWheels(0, 0); // Give up
+                // To re-enable, user might need to switch out of auto mode and back in,
+                // which would call autonomous_mode_init() and reset s_recovery_attempts.
+                // Or stay in this state until a manual intervention/reset command.
+                // For now, it just stops.
+                return; // effectively halts further autonomous steps until mode is reset
+            }
+            robot_stuck = false; bump_stuck = false;
+            current_robot_state = ROBOT_STATE_SCANNING;
+            break;
+
+        default:
+            lcd_printf("State: UNKNOWN");
+            uart_sendStr("STATE: UNKNOWN! Resetting to INIT.\n");
+            current_robot_state = ROBOT_STATE_INIT;
+            break;
+    }
+}

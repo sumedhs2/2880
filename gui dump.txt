@@ -1,0 +1,971 @@
+Data {'IR: 696.49 V Angle: 9 \r\nIR Lesser \r\n'}
+Data {'IR: 693.43 V Angle: 10 \r\nIR Lesser \r\n'}
+Data {'IR: 695.21 V Angle: 11 \r\nIR Lesser \r\n'}
+Data {'IR: 674.10 V Angle: 12 \r\nIR Lesser \r\n'}
+Data {'IR: 680.80 V Angle: 13 \r\nIR Lesser \r\n'}
+Data {'IR: 680.10 V Angle: 14 \r\nIR Lesser \r\n'}
+Data {'IR: 585.60 V Angle: 15 \r\nIR Lesser \r\n'}
+Data {'IR: 581.29 V Angle: 16 \r\nIR Lesser \r\n'}
+Data {'IR: 581.88 V Angle: 17 \r\nIR Lesser \r\n'}
+Data {'IR: 727.05 V Angle: 18 \r\nIR Lesser \r\n'}
+Data {'IR: 728.05 V Angle: 19 \r\nIR Lesser \r\n'}
+Data {'IR: 730.88 V Angle: 20 \r\nIR Lesser \r\n'}
+Data {'IR: 641.91 V Angle: 21 \r\nIR Lesser \r\n'}
+Data {'IR: 641.26 V Angle: 22 \r\nIR Lesser \r\n'}
+Data {'IR: 637.05 V Angle: 23 \r\nIR Lesser \r\n'}
+Data {'IR: 953.83 V Angle: 24 \r\nIR Lesser \r\n'}
+Data {'IR: 938.19 V Angle: 25 \r\nIR Lesser \r\n'}
+Data {'IR: 1007.90 V Angle: 26 \r\nIR Lesser \r\n'}
+Data {'IR: 1019.67 V Angle: 27 \r\nIR Lesser \r\n'}
+Data {'IR: 1012.48 V Angle: 28 \r\nIR Lesser \r\n'}
+Data {'IR: 1058.26 V Angle: 29 \r\nIR Lesser \r\n'}
+Data {'IR: 1054.96 V Angle: 30 \r\nIR Lesser \r\n'}
+Data {'IR: 1061.98 V Angle: 31 \r\nIR Greater \r\n'}
+Data {'IR: 1112.00 V Angle: 32 \r\nIR Greater \r\n'}
+Data {'IR: 1111.49 V Angle: 33 \r\nIR Greater \r\n'}
+Data {'IR: 1112.62 V Angle: 34 \r\nIR Greater \r\n'}
+Data {'IR: 1159.56 V Angle: 35 \r\nIR Greater \r\n'}
+Data {'IR: 1153.48 V Angle: 36 \r\nIR Greater \r\n'}
+Data {'IR: 1149.77 V Angle: 37 \r\nIR Greater \r\n'}
+Data {'IR: 1217.17 V Angle: 38 \r\nIR Greater \r\n'}
+Data {'IR: 1211.48 V Angle: 39 \r\nIR Greater \r\n'}
+Data {'IR: 1266.69 V Angle: 40 \r\nIR Greater \r\n'}
+Data {'IR: 1270.89 V Angle: 41 \r\nIR Greater \r\n'}
+Data {'IR: 1269.26 V Angle: 42 \r\nIR Greater \r\n'}
+Data {'IR: 1304.72 V Angle: 43 \r\nIR Greater \r\n'}
+Data {'IR: 1310.35 V Angle: 44 \r\nIR Greater \r\n'}
+Data {'IR: 1309.25 V Angle: 45 \r\nIR Greater \r\n'}
+Data {'IR: 1362.16 V Angle: 46 \r\nIR Greater \r\n'}
+Data {'IR: 1361.96 V Angle: 47 \r\nIR Greater \r\n'}
+Data {'IR: 1363.03 V Angle: 48 \r\nIR Greater \r\n'}
+Data {'IR: 1394.45 V Angle: 49 \r\nIR Greater \r\n'}
+Data {'IR: 1394.21 V Angle: 50 \r\nIR Greater \r\n'}
+Data {'IR: 1404.28 V Angle: 51 \r\nIR Greater \r\n'}
+Data {'IR: 1397.15 V Angle: 52 \r\nIR Greater \r\n'}
+Data {'IR: 1422.72 V Angle: 53 \r\nIR Greater \r\n'}
+Data {'IR: 1011.41 V Angle: 54 \r\nIR Lesser \r\n'}
+Data {'Ping: 28.75 \r\n'}
+Data {'Ping: 30.04 \r\n'}
+Data {'Ping: 30.88 \r\n'}
+Data {'Ping: 29.50 \r\n'}
+Data {'Ping: 37.87 \r\n'}
+Data {'Ping: 30.37 \r\n'}
+Data {'Ping: 31.23 \r\nANGLE 42 DIST 3.12 WIDTH 12.14\n'}
+Data {'IR: 1358.15 V Angle: 55 \r\nIR Lesser \r\n'}
+Data {'IR: 1382.53 V Angle: 56 \r\nIR Lesser \r\n'}
+Data {'IR: 1381.90 V Angle: 57 \r\nIR Greater \r\n'}
+Data {'IR: 1360.07 V Angle: 58 \r\nIR Greater \r\n'}
+Data {'IR: 1357.96 V Angle: 59 \r\nIR Greater \r\n'}
+Data {'IR: 1368.25 V Angle: 60 \r\nIR Greater \r\n'}
+Data {'IR: 1152.15 V Angle: 61 \r\nIR Greater \r\n'}
+Data {'IR: 1149.47 V Angle: 62 \r\nIR Greater \r\n'}
+Data {'IR: 1158.32 V Angle: 63 \r\nIR Greater \r\n'}
+Data {'IR: 799.80 V Angle: 64 \r\nIR Lesser \r\n'}
+Data {'Ping: 28.88 \r\n'}
+Data {'Ping: 30.19 \r\n'}
+Data {'Ping: 29.77 \r\n'}
+Data {'Ping: 30.19 \r\n'}
+Data {'Ping: 29.72 \r\n'}
+Data {'Ping: 30.19 \r\n'}
+Data {'Ping: 29.82 \r\n'}
+Data {'ANGLE 60 DIST 2.98 WIDTH 3.13\n'}
+Data {'IR: 784.56 V Angle: 65 \r\nIR Lesser \r\n'}
+Data {'IR: 807.33 V Angle: 66 \r\nIR Lesser \r\n'}
+Data {'IR: 828.32 V Angle: 67 \r\nIR Lesser \r\n'}
+Data {'IR: 798.74 V Angle: 68 \r\nIR Lesser \r\n'}
+Data {'IR: 795.20 V Angle: 69 \r\nIR Lesser \r\n'}
+Data {'IR: 796.63 V Angle: 70 \r\nIR Lesser \r\n'}
+Data {'IR: 876.93 V Angle: 71 \r\nIR Lesser \r\n'}
+Data {'IR: 876.37 V Angle: 72 \r\nIR Lesser \r\n'}
+Data {'IR: 877.09 V Angle: 73 \r\nIR Lesser \r\n'}
+Data {'IR: 877.51 V Angle: 74 \r\nIR Lesser \r\n'}
+Data {'IR: 905.59 V Angle: 75 \r\nIR Lesser \r\n'}
+Data {'IR: 897.21 V Angle: 76 \r\nIR Lesser \r\n'}
+Data {'IR: 839.12 V Angle: 77 \r\nIR Lesser \r\n'}
+Data {'IR: 838.35 V Angle: 78 \r\nIR Lesser \r\n'}
+Data {'IR: 840.61 V Angle: 79 \r\nIR Lesser \r\n'}
+Data {'IR: 850.69 V Angle: 80 \r\nIR Lesser \r\n'}
+Data {'IR: 868.65 V Angle: 81 \r\nIR Lesser \r\n'}
+Data {'IR: 744.17 V Angle: 82 \r\nIR Lesser \r\n'}
+Data {'IR: 624.36 V Angle: 83 \r\nIR Lesser \r\n'}
+Data {'IR: 636.97 V Angle: 84 \r\nIR Lesser \r\n'}
+Data {'IR: 526.61 V Angle: 85 \r\nIR Lesser \r\n'}
+Data {'IR: 527.85 V Angle: 86 \r\nIR Lesser \r\n'}
+Data {'IR: 530.21 V Angle: 87 \r\nIR Lesser \r\n'}
+Data {'IR: 544.20 V Angle: 88 \r\nIR Lesser \r\n'}
+Data {'IR: 560.95 V Angle: 89 \r\nIR Lesser \r\n'}
+Data {'IR: 565.38 V Angle: 90 \r\nIR Lesser \r\n'}
+Data {'IR: 526.95 V Angle: 91 \r\nIR Lesser \r\n'}
+Data {'IR: 528.22 V Angle: 92 \r\nIR Lesser \r\n'}
+Data {'IR: 527.23 V Angle: 93 \r\nIR Lesser \r\n'}
+Data {'IR: 527.56 V Angle: 94 \r\nIR Lesser \r\n'}
+Data {'IR: 534.33 V Angle: 95 \r\nIR Lesser \r\n'}
+Data {'IR: 540.55 V Angle: 96 \r\nIR Lesser \r\n'}
+Data {'IR: 536.11 V Angle: 97 \r\nIR Lesser \r\n'}
+Data {'IR: 534.59 V Angle: 98 \r\nIR Lesser \r\n'}
+Data {'IR: 567.31 V Angle: 99 \r\nIR Lesser \r\n'}
+Data {'IR: 568.19 V Angle: 100 \r\nIR Lesser \r\n'}
+Data {'IR: 568.03 V Angle: 101 \r\nIR Lesser \r\n'}
+Data {'IR: 726.98 V Angle: 102 \r\nIR Lesser \r\n'}
+Data {'IR: 748.31 V Angle: 103 \r\nIR Lesser \r\n'}
+Data {'IR: 739.77 V Angle: 104 \r\nIR Lesser \r\n'}
+Data {'IR: 922.45 V Angle: 105 \r\nIR Lesser \r\n'}
+Data {'IR: 912.70 V Angle: 106 \r\nIR Lesser \r\n'}
+Data {'IR: 921.65 V Angle: 107 \r\nIR Lesser \r\n'}
+Data {'IR: 945.24 V Angle: 108 \r\nIR Lesser \r\n'}
+Data {'IR: 939.77 V Angle: 109 \r\nIR Lesser \r\n'}
+Data {'IR: 930.95 V Angle: 110 \r\nIR Lesser \r\n'}
+Data {'IR: 941.48 V Angle: 111 \r\nIR Lesser \r\n'}
+Data {'IR: 941.87 V Angle: 112 \r\nIR Lesser \r\n'}
+Data {'IR: 937.75 V Angle: 113 \r\nIR Lesser \r\n'}
+Data {'IR: 945.53 V Angle: 114 \r\nIR Lesser \r\n'}
+Data {'IR: 949.50 V Angle: 115 \r\nIR Lesser \r\n'}
+Data {'IR: 948.50 V Angle: 116 \r\nIR Lesser \r\n'}
+Data {'IR: 958.95 V Angle: 117 \r\nIR Lesser \r\n'}
+Data {'IR: 947.51 V Angle: 118 \r\nIR Lesser \r\n'}
+Data {'IR: 933.60 V Angle: 119 \r\nIR Lesser \r\n'}
+Data {'IR: 942.62 V Angle: 120 \r\nIR Lesser \r\n'}
+Data {'IR: 964.46 V Angle: 121 \r\nIR Lesser \r\n'}
+Data {'IR: 924.12 V Angle: 122 \r\nIR Lesser \r\n'}
+Data {'IR: 924.41 V Angle: 123 \r\nIR Lesser \r\n'}
+Data {'IR: 924.85 V Angle: 124 \r\nIR Lesser \r\n'}
+Data {'IR: 945.07 V Angle: 125 \r\nIR Lesser \r\n'}
+Data {'IR: 944.21 V Angle: 126 \r\nIR Lesser \r\n'}
+Data {'IR: 933.74 V Angle: 127 \r\nIR Lesser \r\n'}
+Data {'IR: 923.29 V Angle: 128 \r\nIR Lesser \r\n'}
+Data {'IR: 931.59 V Angle: 129 \r\nIR Lesser \r\n'}
+Data {'IR: 797.91 V Angle: 130 \r\nIR Lesser \r\n'}
+Data {'IR: 811.49 V Angle: 131 \r\nIR Lesser \r\n'}
+Data {'IR: 795.62 V Angle: 132 \r\nIR Lesser \r\n'}
+Data {'IR: 754.03 V Angle: 133 \r\nIR Lesser \r\n'}
+Data {'IR: 764.27 V Angle: 134 \r\nIR Lesser \r\n'}
+Data {'IR: 765.89 V Angle: 135 \r\nIR Lesser \r\n'}
+Data {'IR: 679.42 V Angle: 136 \r\nIR Lesser \r\n'}
+Data {'IR: 673.38 V Angle: 137 \r\nIR Lesser \r\n'}
+Data {'IR: 680.12 V Angle: 138 \r\nIR Lesser \r\n'}
+Data {'IR: 1133.75 V Angle: 139 \r\nIR Lesser \r\n'}
+Data {'IR: 1127.94 V Angle: 140 \r\nIR Lesser \r\n'}
+Data {'IR: 1124.84 V Angle: 141 \r\nIR Greater \r\n'}
+Data {'IR: 1646.37 V Angle: 142 \r\nIR Greater \r\n'}
+Data {'IR: 1637.89 V Angle: 143 \r\nIR Greater \r\n'}
+Data {'IR: 1642.35 V Angle: 144 \r\nIR Greater \r\n'}
+Data {'IR: 1647.11 V Angle: 145 \r\nIR Greater \r\n'}
+Data {'IR: 1640.22 V Angle: 146 \r\nIR Greater \r\n'}
+Data {'IR: 1606.41 V Angle: 147 \r\nIR Greater \r\n'}
+Data {'IR: 1601.21 V Angle: 148 \r\nIR Greater \r\n'}
+Data {'IR: 1610.67 V Angle: 149 \r\nIR Greater \r\n'}
+Data {'IR: 1550.72 V Angle: 150 \r\nIR Greater \r\n'}
+Data {'IR: 1547.39 V Angle: 151 \r\nIR Greater \r\n'}
+Data {'IR: 1566.34 V Angle: 152 \r\nIR Greater \r\n'}
+Data {'IR: 1467.01 V Angle: 153 \r\nIR Greater \r\n'}
+Data {'IR: 1473.53 V Angle: 154 \r\nIR Greater \r\n'}
+Data {'IR: 1469.39 V Angle: 155 \r\nIR Greater \r\n'}
+Data {'IR: 1393.03 V Angle: 156 \r\nIR Greater \r\n'}
+Data {'IR: 1397.00 V Angle: 157 \r\nIR Greater \r\n'}
+Data {'IR: 1356.25 V Angle: 158 \r\nIR Greater \r\n'}
+Data {'IR: 1360.06 V Angle: 159 \r\nIR Greater \r\n'}
+Data {'IR: 1358.80 V Angle: 160 \r\nIR Greater \r\n'}
+Data {'IR: 1262.22 V Angle: 161 \r\nIR Greater \r\n'}
+Data {'IR: 1266.96 V Angle: 162 \r\nIR Greater \r\n'}
+Data {'IR: 1256.50 V Angle: 163 \r\nIR Greater \r\n'}
+Data {'IR: 1207.66 V Angle: 164 \r\nIR Greater \r\n'}
+Data {'IR: 1217.95 V Angle: 165 \r\nIR Greater \r\n'}
+Data {'IR: 1201.39 V Angle: 166 \r\nIR Greater \r\n'}
+Data {'IR: 1151.72 V Angle: 167 \r\nIR Greater \r\n'}
+Data {'IR: 1142.31 V Angle: 168 \r\nIR Greater \r\n'}
+Data {'IR: 877.32 V Angle: 169 \r\nIR Lesser \r\n'}
+Data {'Ping: 223.23 \r\n'}
+Data {'Ping: 26.29 \r\n'}
+Data {'Ping: 25.84 \r\n'}
+Data {'Ping: 25.84 \r\n'}
+Data {'Ping: 26.30 \r\n'}
+Data {'Ping: 26.30 \r\n'}
+Data {'Ping: 58.97 \r\nANGLE 154 DIST 5.90 WIDTH 28.31\n'}
+Data {'IR: 1339.91 V Angle: 170 \r\nIR Lesser \r\n'}
+Data {'IR: 1333.66 V Angle: 171 \r\nIR Lesser \r\n'}
+Data {'IR: 1337.50 V Angle: 172 \r\nIR Greater \r\n'}
+Data {'IR: 1302.00 V Angle: 173 \r\nIR Greater \r\n'}
+Data {'IR: 1296.52 V Angle: 174 \r\nIR Greater \r\n'}
+Data {'IR: 1303.85 V Angle: 175 \r\nIR Greater \r\n'}
+Data {'IR: 1152.57 V Angle: 176 \r\nIR Greater \r\n'}
+Data {'IR: 1141.86 V Angle: 177 \r\nIR Greater \r\n'}
+Data {'IR: 1149.37 V Angle: 178 \r\nIR Greater \r\n'}
+Data {'IR: 790.99 V Angle: 179 \r\nIR Lesser \r\n'}
+Data {'Ping: 176.60 \r\n'}
+Data {'Ping: 176.95 \r\n'}
+Data {'Ping: 174.90 \r\n'}
+Data {'Ping: 174.94 \r\n'}
+Data {'Ping: 175.71 \r\n'}
+Data {'Ping: 145.80 \r\n'}
+Data {'Ping: 170.82 \r\nANGLE 175 DIST 17.08 WIDTH 17.90\n'}
+Data {'IR: 654.31 V Angle: 180 \r\nIR Lesser \r\nEND\n'}
+Saved 3D map to X:\CprE288Workspace\Lab7\cybot_3d_map.png
+Data {'w\n'}
+Data {'Position X 5.50 Y 9.50 THETA 0.00 \n'}
+Data {'w\n'}
+Data {'Position X 5.50 Y 9.50 THETA -0.33 \n'}
+Data {'w\n'}
+Data {'w\n'}
+Data {'Position X 5.50 Y 9.50 THETA -0.22 \n'}
+Data {'w\n'}
+Data {'Position X 5.50 Y 9.50 THETA -0.43 \n'}
+Data {'w\n'}
+Data {'Position X 5.50 Y 9.50 THETA -0.33 \n'}
+Data {'w\n'}
+Data {'Position X 5.50 Y 9.50 THETA -0.33 \n'}
+Data {'w\n'}
+Data {'Position X 5.50 Y 9.50 THETA -0.22 \n'}
+Data {'w\n'}
+Data {'Position X 5.50 Y 9.50 THETA -0.11 \n'}
+Data {'w\n'}
+Data {'Position X 5.50 Y 9.50 THETA -0.22 \n'}
+Data {'w\n'}
+Data {'Position X 5.50 Y 9.50 THETA -0.11 \n'}
+Data {'a\n'}
+Data {'a\n'}
+Data {'a\n'}
+Data {'d\n'}
+Data {'d\n'}
+Data {'a\n'}
+Data {'Position X 5.50 Y 9.50 THETA 2.93 \n'}
+Data {'a\n'}
+Data {'Position X 5.50 Y 9.50 THETA 2.93 \n'}
+Data {'www\n'}
+Data {'Position X 5.50 Y 9.50 THETA -0.33 \n'}
+Data {'w\n'}
+Data {'Position X 5.50 Y 9.50 THETA -0.11 \n'}
+Data {'w\n'}
+Data {'Position X 5.50 Y 9.50 THETA -0.22 \n'}
+Data {'w\n'}
+Data {'Position X 5.50 Y 9.50 THETA -0.11 \n'}
+Data {'w\n'}
+Data {'Position X 5.50 Y 9.50 THETA -0.22 \n'}
+Receive error: timed out
+PS X:\CprE288Workspace\Lab7> ^C
+PS X:\CprE288Workspace\Lab7>
+PS X:\CprE288Workspace\Lab7>  x:; cd 'x:\CprE288Workspace\Lab7'; & 'c:\Program Files\Python312\python.exe' 'c:\Users\sumedhs\.vscode\extensions\ms-python.debugpy-2024.8.0-win32-x64\bundled\libs\debugpy\adapter/../..\debugpy\launcher' '57758' '--' 'X:\CprE288Workspace\Lab7\cybotgui.py' 
+Data {'r\nr\nCalibrated to: 1013.03 \r\nIR: 593.23 V Angle: 0 \r\nIR Lesser \r\nIR: 598.43 V Angle: 1 \r\nIR Lesser \r\nIR: 680.94 V Angle: 2 \r\nIR Lesser \r\nIR: 681.01 V Angle: 3 \r\nIR Lesser \r\nIR: 562.55 V Angle: 4 \r\nIR Lesser \r\nIR: 592.01 V Angle: 5 \r\nIR Lesser \r\nIR: 569.41 V Angle: 6 \r\nIR Lesser \r\nIR: 612.50 V Angle: 7 \r\nIR Lesser \r\nIR: 627.34 V Angle: 8 \r\nIR Lesser \r\nIR: 617.91 V Angle: 9 \r\nIR Lesser \r\nIR: 584.53 V Angle: 10 \r\nIR Lesser \r\nIR: 588.84 V Angle: 11 \r\nIR Lesser \r\nIR: 602.36 V Angle: 12 \r\nIR Lesser \r\nIR: 585.67 V Angle: 13 \r\nIR Lesser \r\nIR: 582.90 V Angle: 14 \r\nIR Lesser \r\nIR: 587.48 V Angle: 15 \r\nIR Lesser \r\nIR: 732.49 V Angle: 16 \r\nIR Lesser \r\nIR: 727.18 V Angle: 17 \r\nIR Lesser \r\nIR: 730.71 V Angle: 18 \r\nIR Lesser \r\nIR: 641.33 V Angle: 19 \r\nIR Lesser \r\nIR: 632.36 V Angle: 20 \r\nIR Lesser \r\nIR: 675.60 V Angle: 21 \r\nIR Lesser \r\nIR: 675.55 V Angle: 22 \r\nIR Lesser \r\nIR: 682.29 V Angle: 23 \r\nIR Lesser \r\nIR: 936.21 V Angle: 24 \r\nIR Lesser \r\nIR: 944.14 V Angle: 25 \r\nIR Lesser \r\nIR: 943.09 V Angle: 26 \r\nIR Lesser \r\nIR: 86'}
+Data {'6.12 V Angle: 27 \r\nIR Lesser \r\nIR: 862.86 V Angle: 28 \r\nIR Lesser \r\nIR: 864.22 V Angle: 29 \r\nIR Lesser \r\nIR: 916.67 V Angle: 30 \r\nIR Lesser \r\nIR: 909.46 V Angle: 31 \r\nIR Lesser \r\nIR: 906.43 V Angle: 32 \r\nIR Lesser \r\nIR: 1124.82 V Angle: 33 \r\nIR Lesser \r\nIR: 1109.95 V Angle: 34 \r\nIR Lesser \r\nIR: 1110.47 V Angle: 35 \r\nIR Greater \r\nIR: 1107.67 V Angle: 36 \r\nIR Greater \r\nIR: 1118.38 V Angle: 37 \r\nIR Greater \r\nIR: 1227.60 V Angle: 38 \r\nIR Greater \r\nIR: 1233.93 V Angle: 39 \r\nIR Greater \r\nIR: 1230.41 V Angle: 40 \r\nIR Greater \r\nIR: 1268.52 V Angle: 41 \r\nIR Greater \r\nIR: 1267.36 V Angle: 42 \r\nIR Greater \r\nIR: 1271.29 V Angle: 43 \r\nIR Greater \r\nIR: 1322.38 V Angle: 44 \r\nIR Greater \r\nIR: 1320.10 V Angle: 45 \r\nIR Greater \r\nIR: 1326.52 V Angle: 46 \r\nIR Greater \r\nIR: 1363.83 V Angle: 47 \r\nIR Greater \r\nIR: 1357.70 V Angle: 48 \r\nIR Greater \r\nIR: 1381.00 V Angle: 49 \r\nIR Greater \r\nIR: 1410.16 V Angle: 50 \r\nIR Greater \r\nIR: 1395.97 V Angle: 51 \r\nIR Greater \r\nIR: 1361.20 V Angle: 52 \r\nIR Greater \r\nIR: 1398.69 V Angle: 53 \r\nIR G'}
+Data {'reater \r\nIR: 1356.12 V Angle: 54 \r\nIR Greater \r\nIR: 918.81 V Angle: 55 \r\nIR Lesser \r\nPing: 28.44 \r\nPing: 30.58 \r\nPing: 30.05 \r\nPing: 30.58 \r\nPing: 30.58 \r\nPing: 29.62 \r\nPing: 29.98 \r\nANGLE 44 DIST 3.00 WIDTH 10.03\nIR: 1398.19 V Angle: 56 \r\nIR Lesser \r\nIR: 1403.56 V Angle: 57 \r\nIR Lesser \r\nIR: 1411.09 V Angle: 58 \r\nIR Greater \r\nIR: 1416.89 V Angle: 59 \r\nIR Greater \r\nIR: 1417.85 V Angle: 60 \r\nIR Greater \r\nIR: 1419.05 V Angle: 61 \r\nIR Greater \r\nIR: 810.32 V Angle: 62 \r\nIR Lesser \r\nPing: 29.30 \r\nPing: 30.61 \r\nPing: 30.63 \r\nPing: 31.07 \r\nPing: 31.07 \r\nPing: 31.07 \r\nPing: 30.63 \r\nIR: 796.14 V Angle: 63 \r\nIR Lesser \r\nIR: 799.05 V Angle: 64 \r\nIR Lesser \r\nIR: 796.37 V Angle: 65 \r\nIR Lesser \r\nIR: 786.66 V Angle: 66 \r\nIR Lesser \r\nIR: 785.10 V Angle: 67 \r\nIR Lesser \r\nIR: 787.55 V Angle: 68 \r\nIR Lesser \r\nIR: 842.35 V Angle: 69 \r\nIR Lesser \r\nIR: 853.22 V Angle: 70 \r\nIR Lesser \r\nIR: 845.62 V Angle: 71 \r\nIR Lesser \r\nIR: 880.19 V Angle: 72 \r\nIR Lesser \r\nIR: 870.06 V Angle: 73 \r\nIR Lesser \r\nIR: 879.80 V Angle: 74 \r\nIR Lesser \r'}
+Data {'\nIR: 878.75 V Angle: 75 \r\nIR Lesser \r\nIR: 879.70 V Angle: 76 \r\nIR Lesser \r\nIR: 879.53 V Angle: 77 \r\nIR Lesser \r\nIR: 854.54 V Angle: 78 \r\nIR Lesser \r\nIR: 846.59 V Angle: 79 \r\nIR Lesser \r\nIR: 847.74 V Angle: 80 \r\nIR Lesser \r\nIR: 794.15 V Angle: 81 \r\nIR Lesser \r\nIR: 784.82 V Angle: 82 \r\nIR Lesser \r\nIR: 784.86 V Angle: 83 \r\nIR Lesser \r\nIR: 568.72 V Angle: 84 \r\nIR Lesser \r\nIR: 589.66 V Angle: 85 \r\nIR Lesser \r\nIR: 529.52 V Angle: 86 \r\nIR Lesser \r\nIR: 536.94 V Angle: 87 \r\nIR Lesser \r\nIR: 535.55 V Angle: 88 \r\nIR Lesser \r\nIR: 526.59 V Angle: 89 \r\nIR Lesser \r\nIR: 527.14 V Angle: 90 \r\nIR Lesser \r\nIR: 527.41 V Angle: 91 \r\nIR Lesser \r\nIR: 527.96 V Angle: 92 \r\nIR Lesser \r\nIR: 535.19 V Angle: 93 \r\nIR Lesser \r\nIR: 535.86 V Angle: 94 \r\nIR Lesser \r\nIR: 546.74 V Angle: 95 \r\nIR Lesser \r\nIR: 552.67 V Angle: 96 \r\nIR Lesser \r\nIR: 528.89 V Angle: 97 \r\nIR Lesser \r\nIR: 527.89 V Angle: 98 \r\nIR Lesser \r\nIR: 528.72 V Angle: 99 \r\nIR Lesser \r\nIR: 536.16 V Angle: 100 \r\nIR Lesser \r\nIR: 537.44 V Angle: 101 \r\nIR Lesser \r\nIR: 536.54 V Angle: 10'}
+Data {'2 \r\nIR Lesser \r\nIR: 756.13 V Angle: 103 \r\nIR Lesser \r\nIR: 754.12 V Angle: 104 \r\nIR Lesser \r\nIR: 762.93 V Angle: 105 \r\nIR Lesser \r\nIR: 922.18 V Angle: 106 \r\nIR Lesser \r\nIR: 920.07 V Angle: 107 \r\nIR Lesser \r\nIR: 930.62 V Angle: 108 \r\nIR Lesser \r\nIR: 933.19 V Angle: 109 \r\nIR Lesser \r\nIR: 943.50 V Angle: 110 \r\nIR Lesser \r\nIR: 942.85 V Angle: 111 \r\nIR Lesser \r\nIR: 947.05 V Angle: 112 \r\nIR Lesser \r\nIR: 945.32 V Angle: 113 \r\nIR Lesser \r\nIR: 959.08 V Angle: 114 \r\nIR Lesser \r\nIR: 968.59 V Angle: 115 \r\nIR Lesser \r\nIR: 951.92 V Angle: 116 \r\nIR Lesser \r\nIR: 949.10 V Angle: 117 \r\nIR Lesser \r\nIR: 945.80 V Angle: 118 \r\nIR Lesser \r\nIR: 958.25 V Angle: 119 \r\nIR Lesser \r\nIR: 929.74 V Angle: 120 \r\nIR Lesser \r\nIR: 930.47 V Angle: 121 \r\nIR Lesser \r\nIR: 928.47 V Angle: 122 \r\nIR Lesser \r\nIR: 929.17 V Angle: 123 \r\nIR Lesser \r\nIR: 922.77 V Angle: 124 \r\nIR Lesser \r\nIR: 919.95 V Angle: 125 \r\nIR Lesser \r\nIR: 930.28 V Angle: 126 \r\nIR Lesser \r\nIR: 932.38 V Angle: 127 \r\nIR Lesser \r\nIR: 942.48 V Angle: 128 \r\nIR Lesser \r\nIR: 881.56 V Angle: '}
+Data {'129 \r\nIR Lesser \r\nIR: 879.85 V Angle: 130 \r\nIR Lesser \r\nIR: 866.19 V Angle: 131 \r\nIR Lesser \r\nIR: 805.77 V Angle: 132 \r\nIR Lesser \r\nIR: 782.98 V Angle: 133 \r\nIR Lesser \r\nIR: 727.42 V Angle: 134 \r\nIR Lesser \r\nIR: 726.21 V Angle: 135 \r\nIR Lesser \r\nIR: 732.81 V Angle: 136 \r\nIR Lesser \r\nIR: 753.04 V Angle: 137 \r\nIR Lesser \r\nIR: 781.50 V Angle: 138 \r\nIR Lesser \r\nIR: 751.55 V Angle: 139 \r\nIR Lesser \r\nIR: 1416.43 V Angle: 140 \r\nIR Lesser \r\nIR: 1418.95 V Angle: 141 \r\nIR Lesser \r\nIR: 1428.67 V Angle: 142 \r\nIR Greater \r\nIR: 1642.64 V Angle: 143 \r\nIR Greater \r\nIR: 1648.49 V Angle: 144 \r\nIR Greater \r\nIR: 1637.59 V Angle: 145 \r\nIR Greater \r\nIR: 1627.27 V Angle: 146 \r\nIR Greater \r\nIR: 1645.41 V Angle: 147 \r\nIR Greater \r\nIR: 1587.96 V Angle: 148 \r\nIR Greater \r\nIR: 1591.15 V Angle: 149 \r\nIR Greater \r\nIR: 1583.55 V Angle: 150 \r\nIR Greater \r\nIR: 1508.53 V Angle: 151 \r\nIR Greater \r\nIR: 1517.03 V Angle: 152 \r\nIR Greater \r\nIR: 1503.77 V Angle: 153 \r\nIR Greater \r\nIR: 1455.58 V Angle: 154 \r\nIR Greater \r\nIR: 1445.81 V Angle: 155 \r\nI'}
+Data {'R Greater \r\nIR: 1455.79 V Angle: 156 \r\nIR Greater \r\nIR: 1377.99 V Angle: 157 \r\nIR Greater \r\nIR: 1371.86 V Angle: 158 \r\nIR Greater \r\nIR: 1336.19 V Angle: 159 \r\nIR Greater \r\nIR: 1334.68 V Angle: 160 \r\nIR Greater \r\nIR: 1358.90 V Angle: 161 \r\nIR Greater \r\nIR: 1206.07 V Angle: 162 \r\nIR Greater \r\nIR: 1203.26 V Angle: 163 \r\nIR Greater \r\nIR: 1210.68 V Angle: 164 \r\nIR Greater \r\nIR: 1204.74 V Angle: 165 \r\nIR Greater \r\nIR: 1211.06 V Angle: 166 \r\nIR Greater \r\nIR: 1206.96 V Angle: 167 \r\nIR Greater \r\nIR: 1088.33 V Angle: 168 \r\nIR Greater \r\nIR: 1094.67 V Angle: 169 \r\nIR Greater \r\nIR: 1087.77 V Angle: 170 \r\nIR Greater \r\nIR: 726.74 V Angle: 171 \r\nIR Lesser \r\nPing: 177.20 \r\nPing: 28.15 \r\nPing: 28.15 \r\nPing: 28.14 \r\nPing: 28.15 \r\nPing: 28.15 \r\nPing: 52.99 \r\nANGLE 156 DIST 5.30 WIDTH 26.42\nIR: 1316.29 V Angle: 172 \r\nIR Lesser \r\nIR: 1323.14 V Angle: 173 \r\nIR Lesser \r\nIR: 1319.48 V Angle: 174 \r\nIR Greater \r\nIR: 1317.74 V Angle: 175 \r\nIR Greater \r\nIR: 1322.83 V Angle: 176 \r\nIR Greater \r\nIR: 1204.37 V Angle: 177 \r\nIR Greater \r\nIR: 1'}
+Data {'224.92 V Angle: 178 \r\nIR Greater \r\nIR: 1199.98 V Angle: 179 \r\nIR Greater \r\nIR: 969.77 V Angle: 180 \r\nIR Lesser \r\nPing: 176.32 \r\nPing: 175.40 \r\nPing: 175.54 \r\nPing: 175.37 \r\nPing: 175.84 \r\nPing: 175.08 \r\nPing: 175.59 \r\nANGLE 176 DIST 17.56 WIDTH 15.33\nEND\nw\nPOS X 5.50 Y 9.50 THETA -0.22 \nscan\n'}
+Saved 3D map to X:\CprE288Workspace\Lab7\cybot_3d_map.png
+Receive error: could not convert string to float: 'X'
+PS X:\CprE288Workspace\Lab7> ^C
+PS X:\CprE288Workspace\Lab7>
+PS X:\CprE288Workspace\Lab7>  x:; cd 'x:\CprE288Workspace\Lab7'; & 'c:\Program Files\Python312\python.exe' 'c:\Users\sumedhs\.vscode\extensions\ms-python.debugpy-2024.8.0-win32-x64\bundled\libs\debugpy\adapter/../..\debugpy\launcher' '57780' '--' 'X:\CprE288Workspace\Lab7\cybotgui.py' 
+Data {'scan\n'}
+Data {'POS  5.50 9.50 0.33 \n'}
+Saved 3D map to X:\CprE288Workspace\Lab7\cybot_3d_map.png
+Data {'r\n'}
+Data {'Calibrated to: 1046.57 \r\n'}
+Data {'IR: 788.26 V Angle: 0 \r\nIR Lesser \r\n'}
+Data {'IR: 723.66 V Angle: 1 \r\nIR Lesser \r\n'}
+Data {'IR: 726.27 V Angle: 2 \r\nIR Lesser \r\n'}
+Data {'IR: 668.88 V Angle: 3 \r\nIR Lesser \r\n'}
+Data {'IR: 653.21 V Angle: 4 \r\nIR Lesser \r\n'}
+Data {'IR: 653.79 V Angle: 5 \r\nIR Lesser \r\n'}
+Data {'IR: 583.47 V Angle: 6 \r\nIR Lesser \r\n'}
+Data {'IR: 585.24 V Angle: 7 \r\nIR Lesser \r\n'}
+Data {'IR: 587.64 V Angle: 8 \r\nIR Lesser \r\n'}
+Data {'IR: 549.09 V Angle: 9 \r\nIR Lesser \r\n'}
+Data {'IR: 554.73 V Angle: 10 \r\nIR Lesser \r\n'}
+Data {'IR: 555.41 V Angle: 11 \r\nIR Lesser \r\n'}
+Data {'IR: 642.12 V Angle: 12 \r\nIR Lesser \r\n'}
+Data {'IR: 640.11 V Angle: 13 \r\nIR Lesser \r\n'}
+Data {'IR: 634.85 V Angle: 14 \r\nIR Lesser \r\n'}
+Data {'IR: 655.72 V Angle: 15 \r\nIR Lesser \r\n'}
+Data {'IR: 655.04 V Angle: 16 \r\nIR Lesser \r\nIR: 657.60 V Angle: 17 \r\nIR Lesser \r\n'}
+Data {'IR: 641.17 V Angle: 18 \r\nIR Lesser \r\n'}
+Data {'IR: 653.10 V Angle: 19 \r\nIR Lesser \r\n'}
+Data {'IR: 584.99 V Angle: 20 \r\nIR Lesser \r\n'}
+Data {'IR: 589.90 V Angle: 21 \r\nIR Lesser \r\n'}
+Data {'IR: 586.37 V Angle: 22 \r\nIR Lesser \r\n'}
+Data {'IR: 863.31 V Angle: 23 \r\nIR Lesser \r\nIR: 861.01 V Angle: 24 \r\nIR Lesser \r\nIR: 865.41 V Angle: 25 \r\nIR Lesser \r\nIR: 1006.75 V Angle: 26 \r\nIR Lesser \r\n'}
+Data {'IR: 1011.70 V Angle: 27 \r\nIR Lesser \r\n'}
+Data {'IR: 1002.53 V Angle: 28 \r\nIR Lesser \r\n'}
+Data {'IR: 1085.47 V Angle: 29 \r\nIR Lesser \r\n'}
+Data {'IR: 1079.10 V Angle: 30 \r\nIR Lesser \r\n'}
+Data {'IR: 1089.26 V Angle: 31 \r\nIR Greater \r\n'}
+Data {'IR: 1102.58 V Angle: 32 \r\nIR Greater \r\n'}
+Data {'IR: 1096.62 V Angle: 33 \r\nIR Greater \r\n'}
+Data {'IR: 1101.53 V Angle: 34 \r\nIR Greater \r\n'}
+Data {'IR: 1137.92 V Angle: 35 \r\nIR Greater \r\n'}
+Data {'IR: 1128.49 V Angle: 36 \r\nIR Greater \r\nIR: 1209.46 V Angle: 37 \r\nIR Greater \r\n'}
+Data {'IR: 1226.27 V Angle: 38 \r\nIR Greater \r\nIR: 1205.73 V Angle: 39 \r\nIR Greater \r\n'}
+Data {'IR: 1245.44 V Angle: 40 \r\nIR Greater \r\n'}
+Data {'IR: 1270.55 V Angle: 41 \r\nIR Greater \r\n'}
+Data {'IR: 1255.87 V Angle: 42 \r\nIR Greater \r\n'}
+Data {'IR: 1303.04 V Angle: 43 \r\nIR Greater \r\n'}
+Data {'IR: 1310.11 V Angle: 44 \r\nIR Greater \r\n'}
+Data {'IR: 1307.74 V Angle: 45 \r\nIR Greater \r\n'}
+Data {'IR: 1358.53 V Angle: 46 \r\nIR Greater \r\n'}
+Data {'IR: 1364.61 V Angle: 47 \r\nIR Greater \r\n'}
+Data {'IR: 1360.72 V Angle: 48 \r\nIR Greater \r\nIR: 1392.92 V Angle: 49 \r\nIR Greater \r\n'}
+Data {'IR: 1399.62 V Angle: 50 \r\nIR Greater \r\n'}
+Data {'IR: 1378.36 V Angle: 51 \r\nIR Greater \r\n'}
+Data {'IR: 1376.33 V Angle: 52 \r\nIR Greater \r\n'}
+Data {'IR: 1384.01 V Angle: 53 \r\nIR Greater \r\n'}
+Data {'IR: 1015.73 V Angle: 54 \r\nIR Lesser \r\n'}
+Data {'Ping: 28.74 \r\n'}
+Data {'Ping: 30.04 \r\n'}
+Data {'Ping: 29.99 \r\n'}
+Data {'Ping: 30.41 \r\n'}
+Data {'Ping: 30.57 \r\n'}
+Data {'Ping: 30.57 \r\n'}
+Data {'Ping: 30.06 \r\nANGLE 42 DIST 3.01 WIDTH 11.68\n'}
+Data {'IR: 1361.42 V Angle: 55 \r\nIR Lesser \r\n'}
+Data {'IR: 1357.19 V Angle: 56 \r\nIR Lesser \r\n'}
+Data {'IR: 1359.65 V Angle: 57 \r\nIR Greater \r\n'}
+Data {'IR: 1379.15 V Angle: 58 \r\nIR Greater \r\n'}
+Data {'IR: 1377.50 V Angle: 59 \r\nIR Greater \r\n'}
+Data {'IR: 1375.63 V Angle: 60 \r\nIR Greater \r\n'}
+Data {'IR: 1087.82 V Angle: 61 \r\nIR Greater \r\n'}
+Data {'IR: 1066.47 V Angle: 62 \r\nIR Greater \r\n'}
+Data {'IR: 1060.66 V Angle: 63 \r\nIR Greater \r\n'}
+Data {'IR: 797.25 V Angle: 64 \r\nIR Lesser \r\n'}
+Data {'Ping: 28.87 \r\n'}
+Data {'Ping: 29.75 \r\n'}
+Data {'Ping: 29.29 \r\n'}
+Data {'Ping: 29.76 \r\n'}
+Data {'Ping: 29.30 \r\n'}
+Data {'Ping: 29.77 \r\n'}
+Data {'Ping: 29.46 \r\n'}
+Data {'ANGLE 60 DIST 2.95 WIDTH 3.09\n'}
+Data {'IR: 785.04 V Angle: 65 \r\nIR Lesser \r\n'}
+Data {'IR: 784.27 V Angle: 66 \r\nIR Lesser \r\nIR: 783.24 V Angle: 67 \r\nIR Lesser \r\n'}
+Data {'IR: 795.28 V Angle: 68 \r\nIR Lesser \r\n'}
+Data {'IR: 807.28 V Angle: 69 \r\nIR Lesser \r\n'}
+Data {'IR: 806.35 V Angle: 70 \r\nIR Lesser \r\n'}
+Data {'IR: 830.16 V Angle: 71 \r\nIR Lesser \r\n'}
+Data {'IR: 829.04 V Angle: 72 \r\nIR Lesser \r\n'}
+Data {'IR: 817.07 V Angle: 73 \r\nIR Lesser \r\n'}
+Data {'IR: 876.81 V Angle: 74 \r\nIR Lesser \r\n'}
+Data {'IR: 879.85 V Angle: 75 \r\nIR Lesser \r\n'}
+Data {'IR: 886.45 V Angle: 76 \r\nIR Lesser \r\n'}
+Data {'IR: 851.32 V Angle: 77 \r\nIR Lesser \r\nIR: 849.38 V Angle: 78 \r\nIR Lesser \r\n'}
+Data {'IR: 882.45 V Angle: 79 \r\nIR Lesser \r\n'}
+Data {'IR: 876.54 V Angle: 80 \r\nIR Lesser \r\n'}
+Data {'IR: 878.91 V Angle: 81 \r\nIR Lesser \r\n'}
+Data {'IR: 681.44 V Angle: 82 \r\nIR Lesser \r\n'}
+Data {'IR: 679.75 V Angle: 83 \r\nIR Lesser \r\n'}
+Data {'IR: 685.54 V Angle: 84 \r\nIR Lesser \r\n'}
+Data {'IR: 528.28 V Angle: 85 \r\nIR Lesser \r\n'}
+Data {'IR: 535.69 V Angle: 86 \r\nIR Lesser \r\n'}
+Data {'IR: 535.30 V Angle: 87 \r\nIR Lesser \r\n'}
+Data {'IR: 530.07 V Angle: 88 \r\nIR Lesser \r\nIR: 527.70 V Angle: 89 \r\nIR Lesser \r\n'}
+Data {'IR: 527.80 V Angle: 90 \r\nIR Lesser \r\n'}
+Data {'IR: 527.98 V Angle: 91 \r\nIR Lesser \r\nIR: 534.88 V Angle: 92 \r\nIR Lesser \r\n'}
+Data {'IR: 535.84 V Angle: 93 \r\nIR Lesser \r\n'}
+Data {'IR: 535.79 V Angle: 94 \r\nIR Lesser \r\n'}
+Data {'IR: 545.22 V Angle: 95 \r\nIR Lesser \r\n'}
+Data {'IR: 528.55 V Angle: 96 \r\nIR Lesser \r\n'}
+Data {'IR: 528.13 V Angle: 97 \r\nIR Lesser \r\n'}
+Data {'IR: 528.40 V Angle: 98 \r\nIR Lesser \r\nIR: 528.73 V Angle: 99 \r\nIR Lesser \r\n'}
+Data {'IR: 542.71 V Angle: 100 \r\nIR Lesser \r\n'}
+Data {'IR: 535.69 V Angle: 101 \r\nIR Lesser \r\n'}
+Data {'IR: 600.94 V Angle: 102 \r\nIR Lesser \r\n'}
+Data {'IR: 599.35 V Angle: 103 \r\nIR Lesser \r\n'}
+Data {'IR: 618.02 V Angle: 104 \r\nIR Lesser \r\n'}
+Data {'IR: 889.37 V Angle: 105 \r\nIR Lesser \r\n'}
+Data {'IR: 890.55 V Angle: 106 \r\nIR Lesser \r\n'}
+Data {'IR: 887.65 V Angle: 107 \r\nIR Lesser \r\nIR: 927.95 V Angle: 108 \r\nIR Lesser \r\n'}
+Data {'IR: 940.61 V Angle: 109 \r\nIR Lesser \r\n'}
+Data {'IR: 928.68 V Angle: 110 \r\nIR Lesser \r\n'}
+Data {'IR: 949.86 V Angle: 111 \r\nIR Lesser \r\n'}
+Data {'IR: 942.81 V Angle: 112 \r\nIR Lesser \r\n'}
+Data {'IR: 947.51 V Angle: 113 \r\nIR Lesser \r\n'}
+Data {'IR: 958.43 V Angle: 114 \r\nIR Lesser \r\n'}
+Data {'IR: 952.07 V Angle: 115 \r\nIR Lesser \r\n'}
+Data {'IR: 946.35 V Angle: 116 \r\nIR Lesser \r\n'}
+Data {'IR: 945.61 V Angle: 117 \r\nIR Lesser \r\n'}
+Data {'IR: 958.06 V Angle: 118 \r\nIR Lesser \r\n'}
+Data {'IR: 956.75 V Angle: 119 \r\nIR Lesser \r\nIR: 939.49 V Angle: 120 \r\nIR Lesser \r\n'}
+Data {'IR: 926.72 V Angle: 121 \r\nIR Lesser \r\n'}
+Data {'IR: 925.61 V Angle: 122 \r\nIR Lesser \r\n'}
+Data {'IR: 932.63 V Angle: 123 \r\nIR Lesser \r\n'}
+Data {'IR: 932.12 V Angle: 124 \r\nIR Lesser \r\n'}
+Data {'IR: 927.76 V Angle: 125 \r\nIR Lesser \r\n'}
+Data {'IR: 946.30 V Angle: 126 \r\nIR Lesser \r\n'}
+Data {'IR: 927.94 V Angle: 127 \r\nIR Lesser \r\n'}
+Data {'IR: 944.13 V Angle: 128 \r\nIR Lesser \r\n'}
+Data {'IR: 934.71 V Angle: 129 \r\nIR Lesser \r\n'}
+Data {'IR: 819.54 V Angle: 130 \r\nIR Lesser \r\n'}
+Data {'IR: 827.31 V Angle: 131 \r\nIR Lesser \r\n'}
+Data {'IR: 831.42 V Angle: 132 \r\nIR Lesser \r\n'}
+Data {'IR: 730.48 V Angle: 133 \r\nIR Lesser \r\n'}
+Data {'IR: 725.32 V Angle: 134 \r\nIR Lesser \r\n'}
+Data {'IR: 727.66 V Angle: 135 \r\nIR Lesser \r\n'}
+Data {'IR: 646.53 V Angle: 136 \r\nIR Lesser \r\n'}
+Data {'IR: 665.84 V Angle: 137 \r\nIR Lesser \r\n'}
+Data {'IR: 633.80 V Angle: 138 \r\nIR Lesser \r\n'}
+Data {'IR: 945.87 V Angle: 139 \r\nIR Lesser \r\n'}
+Data {'IR: 959.31 V Angle: 140 \r\nIR Lesser \r\n'}
+Data {'IR: 1435.22 V Angle: 141 \r\nIR Lesser \r\n'}
+Data {'IR: 1639.04 V Angle: 142 \r\nIR Lesser \r\n'}
+Data {'IR: 1639.91 V Angle: 143 \r\nIR Greater \r\n'}
+Data {'IR: 1645.41 V Angle: 144 \r\nIR Greater \r\n'}
+Data {'IR: 1637.48 V Angle: 145 \r\nIR Greater \r\n'}
+Data {'IR: 1649.24 V Angle: 146 \r\nIR Greater \r\n'}
+Data {'IR: 1606.83 V Angle: 147 \r\nIR Greater \r\n'}
+Data {'IR: 1603.45 V Angle: 148 \r\nIR Greater \r\n'}
+Data {'IR: 1607.38 V Angle: 149 \r\nIR Greater \r\n'}
+Data {'IR: 1547.60 V Angle: 150 \r\nIR Greater \r\n'}
+Data {'IR: 1554.11 V Angle: 151 \r\nIR Greater \r\n'}
+Data {'IR: 1547.12 V Angle: 152 \r\nIR Greater \r\n'}
+Data {'IR: 1468.32 V Angle: 153 \r\nIR Greater \r\n'}
+Data {'IR: 1471.90 V Angle: 154 \r\nIR Greater \r\n'}
+Data {'IR: 1413.18 V Angle: 155 \r\nIR Greater \r\n'}
+Data {'IR: 1418.14 V Angle: 156 \r\nIR Greater \r\n'}
+Data {'IR: 1411.47 V Angle: 157 \r\nIR Greater \r\n'}
+Data {'IR: 1356.15 V Angle: 158 \r\nIR Greater \r\n'}
+Data {'IR: 1358.73 V Angle: 159 \r\nIR Greater \r\n'}
+Data {'IR: 1352.05 V Angle: 160 \r\nIR Greater \r\n'}
+Data {'IR: 1268.42 V Angle: 161 \r\nIR Greater \r\n'}
+Data {'IR: 1274.07 V Angle: 162 \r\nIR Greater \r\n'}
+Data {'IR: 1260.45 V Angle: 163 \r\nIR Greater \r\n'}
+Data {'IR: 1199.86 V Angle: 164 \r\nIR Greater \r\n'}
+Data {'IR: 1182.33 V Angle: 165 \r\nIR Greater \r\n'}
+Data {'IR: 1148.92 V Angle: 166 \r\nIR Greater \r\n'}
+Data {'IR: 1145.97 V Angle: 167 \r\nIR Greater \r\n'}
+Data {'IR: 1145.17 V Angle: 168 \r\nIR Greater \r\n'}
+Data {'IR: 936.62 V Angle: 169 \r\nIR Lesser \r\n'}
+Data {'Ping: 177.44 \r\n'}
+Data {'Ping: 28.10 \r\n'}
+Data {'Ping: 28.10 \r\n'}
+Data {'Ping: 28.11 \r\n'}
+Data {'Ping: 28.16 \r\n'}
+Data {'Ping: 28.15 \r\n'}
+Data {'Ping: 53.01 \r\nANGLE 155 DIST 5.30 WIDTH 23.50\n'}
+Data {'IR: 1319.43 V Angle: 170 \r\nIR Lesser \r\n'}
+Data {'IR: 1323.22 V Angle: 171 \r\nIR Lesser \r\n'}
+Data {'IR: 1316.03 V Angle: 172 \r\nIR Greater \r\n'}
+Data {'IR: 1287.74 V Angle: 173 \r\nIR Greater \r\n'}
+Data {'IR: 1277.59 V Angle: 174 \r\nIR Greater \r\n'}
+Data {'IR: 1283.32 V Angle: 175 \r\nIR Greater \r\n'}
+Data {'IR: 1010.68 V Angle: 176 \r\nIR Lesser \r\n'}
+Data {'Ping: 176.52 \r\n'}
+Data {'Ping: 175.26 \r\n'}
+Data {'Ping: 175.70 \r\n'}
+Data {'Ping: 176.12 \r\n'}
+Data {'Ping: 175.32 \r\n'}
+Data {'Ping: 175.28 \r\n'}
+Data {'Ping: 175.70 \r\nANGLE 173 DIST 17.57 WIDTH 9.20\n'}
+Data {'IR: 675.96 V Angle: 177 \r\nIR Lesser \r\n'}
+Data {'IR: 674.92 V Angle: 178 \r\nIR Lesser \r\n'}
+Data {'IR: 759.69 V Angle: 179 \r\nIR Lesser \r\n'}
+Data {'IR: 761.65 V Angle: 180 \r\nIR Lesser \r\nEND\n'}
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "c:\Program Files\Python312\Lib\tkinter\__init__.py", line 1968, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "c:\Program Files\Python312\Lib\tkinter\__init__.py", line 862, in callit
+    func(*args)
+  File "c:\Program Files\Python312\Lib\site-packages\matplotlib\backends\_backend_tk.py", line 271, in idle_draw
+    self.draw()
+  File "c:\Program Files\Python312\Lib\site-packages\matplotlib\backends\backend_tkagg.py", line 10, in draw
+    super().draw()
+  File "c:\Program Files\Python312\Lib\site-packages\matplotlib\backends\backend_agg.py", line 387, in draw
+    self.figure.draw(self.renderer)
+  File "c:\Program Files\Python312\Lib\site-packages\matplotlib\artist.py", line 95, in draw_wrapper
+    result = draw(artist, renderer, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Program Files\Python312\Lib\site-packages\matplotlib\artist.py", line 72, in draw_wrapper
+    return draw(artist, renderer)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Program Files\Python312\Lib\site-packages\matplotlib\figure.py", line 3162, in draw
+    mimage._draw_list_compositing_images(
+  File "c:\Program Files\Python312\Lib\site-packages\matplotlib\image.py", line 132, in _draw_list_compositing_images
+    a.draw(renderer)
+  File "c:\Program Files\Python312\Lib\site-packages\matplotlib\artist.py", line 72, in draw_wrapper
+    return draw(artist, renderer)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Program Files\Python312\Lib\site-packages\mpl_toolkits\mplot3d\axes3d.py", line 466, in draw
+    super().draw(renderer)
+  File "c:\Program Files\Python312\Lib\site-packages\matplotlib\artist.py", line 72, in draw_wrapper
+    return draw(artist, renderer)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Program Files\Python312\Lib\site-packages\matplotlib\axes\_base.py", line 3143, in draw
+    mimage._draw_list_compositing_images(
+  File "c:\Program Files\Python312\Lib\site-packages\matplotlib\image.py", line 132, in _draw_list_compositing_images
+    a.draw(renderer)
+  File "c:\Program Files\Python312\Lib\site-packages\matplotlib\artist.py", line 39, in draw_wrapper
+    return draw(artist, renderer, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Program Files\Python312\Lib\site-packages\mpl_toolkits\mplot3d\art3d.py", line 675, in draw
+    super().draw(renderer)
+  File "c:\Program Files\Python312\Lib\site-packages\matplotlib\artist.py", line 72, in draw_wrapper
+    return draw(artist, renderer)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Program Files\Python312\Lib\site-packages\matplotlib\collections.py", line 1004, in draw
+    self.set_sizes(self._sizes, self.figure.dpi)
+                                ^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dpi'
+Saved 3D map to X:\CprE288Workspace\Lab7\cybot_3d_map.png
+PS X:\CprE288Workspace\Lab7> ^C
+PS X:\CprE288Workspace\Lab7>
+PS X:\CprE288Workspace\Lab7>  x:; cd 'x:\CprE288Workspace\Lab7'; & 'c:\Program Files\Python312\python.exe' 'c:\Users\sumedhs\.vscode\extensions\ms-python.debugpy-2024.8.0-win32-x64\bundled\libs\debugpy\adapter/../..\debugpy\launcher' '57796' '--' 'X:\CprE288Workspace\Lab7\cybotgui.py'
+Data {'scan\n'}
+Data {'POS  5.50 9.50 0.22 \n'}
+Saved 3D map to X:\CprE288Workspace\Lab7\cybot_3d_map.png
+Data {'r\n'}
+Data {'Calibrated to: 1049.87 \r\n'}
+Data {'IR: 657.87 V Angle: 0 \r\nIR Lesser \r\n'}
+Data {'IR: 640.71 V Angle: 1 \r\nIR Lesser \r\n'}
+Data {'IR: 612.24 V Angle: 2 \r\nIR Lesser \r\n'}
+Data {'IR: 617.37 V Angle: 3 \r\nIR Lesser \r\n'}
+Data {'IR: 626.89 V Angle: 4 \r\nIR Lesser \r\n'}
+Data {'IR: 549.96 V Angle: 5 \r\nIR Lesser \r\n'}
+Data {'IR: 550.57 V Angle: 6 \r\nIR Lesser \r\n'}
+Data {'IR: 564.99 V Angle: 7 \r\nIR Lesser \r\n'}
+Data {'IR: 563.27 V Angle: 8 \r\nIR Lesser \r\n'}
+Data {'IR: 565.19 V Angle: 9 \r\nIR Lesser \r\n'}
+Data {'IR: 560.77 V Angle: 10 \r\nIR Lesser \r\n'}
+Data {'IR: 612.31 V Angle: 11 \r\nIR Lesser \r\n'}
+Data {'IR: 610.45 V Angle: 12 \r\nIR Lesser \r\n'}
+Data {'IR: 618.09 V Angle: 13 \r\nIR Lesser \r\n'}
+Data {'IR: 785.34 V Angle: 14 \r\nIR Lesser \r\n'}
+Data {'IR: 786.52 V Angle: 15 \r\nIR Lesser \r\n'}
+Data {'IR: 803.94 V Angle: 16 \r\nIR Lesser \r\n'}
+Data {'IR: 680.02 V Angle: 17 \r\nIR Lesser \r\n'}
+Data {'IR: 655.55 V Angle: 18 \r\nIR Lesser \r\n'}
+Data {'IR: 636.02 V Angle: 19 \r\nIR Lesser \r\n'}
+Data {'IR: 635.04 V Angle: 20 \r\nIR Lesser \r\n'}
+Data {'IR: 638.66 V Angle: 21 \r\nIR Lesser \r\n'}
+Data {'IR: 732.40 V Angle: 22 \r\nIR Lesser \r\n'}
+Data {'IR: 732.44 V Angle: 23 \r\nIR Lesser \r\n'}
+Data {'IR: 730.33 V Angle: 24 \r\nIR Lesser \r\n'}
+Data {'IR: 1077.20 V Angle: 25 \r\nIR Lesser \r\n'}
+Data {'IR: 1077.10 V Angle: 26 \r\nIR Lesser \r\n'}
+Data {'IR: 1078.98 V Angle: 27 \r\nIR Greater \r\n'}
+Data {'IR: 1039.55 V Angle: 28 \r\nIR Lesser \r\n'}
+Data {'Ping: 50.16 \r\n'}
+Data {'Ping: 49.75 \r\n'}
+Data {'Ping: 50.11 \r\n'}
+Data {'Ping: 50.57 \r\n'}
+Data {'Ping: 50.16 \r\n'}
+Data {'Ping: 50.17 \r\n'}
+Data {'Ping: 50.16 \r\n'}
+Data {'IR: 1131.83 V Angle: 29 \r\nIR Lesser \r\n'}
+Data {'IR: 1130.04 V Angle: 30 \r\nIR Lesser \r\n'}
+Data {'IR: 1133.26 V Angle: 31 \r\nIR Greater \r\n'}
+Data {'IR: 1104.02 V Angle: 32 \r\nIR Greater \r\n'}
+Data {'IR: 1094.68 V Angle: 33 \r\nIR Greater \r\n'}
+Data {'IR: 1096.69 V Angle: 34 \r\nIR Greater \r\n'}
+Data {'IR: 1172.18 V Angle: 35 \r\nIR Greater \r\n'}
+Data {'IR: 1158.55 V Angle: 36 \r\nIR Greater \r\n'}
+Data {'IR: 1188.23 V Angle: 37 \r\nIR Greater \r\n'}
+Data {'IR: 1194.72 V Angle: 38 \r\nIR Greater \r\n'}
+Data {'IR: 1191.31 V Angle: 39 \r\nIR Greater \r\n'}
+Data {'IR: 1245.61 V Angle: 40 \r\nIR Greater \r\n'}
+Data {'IR: 1251.50 V Angle: 41 \r\nIR Greater \r\n'}
+Data {'IR: 1250.20 V Angle: 42 \r\nIR Greater \r\n'}
+Data {'IR: 1305.88 V Angle: 43 \r\nIR Greater \r\n'}
+Data {'IR: 1301.73 V Angle: 44 \r\nIR Greater \r\n'}
+Data {'IR: 1308.08 V Angle: 45 \r\nIR Greater \r\n'}
+Data {'IR: 1344.30 V Angle: 46 \r\nIR Greater \r\n'}
+Data {'IR: 1338.22 V Angle: 47 \r\nIR Greater \r\n'}
+Data {'IR: 1349.16 V Angle: 48 \r\nIR Greater \r\n'}
+Data {'IR: 1406.07 V Angle: 49 \r\nIR Greater \r\n'}
+Data {'IR: 1392.60 V Angle: 50 \r\nIR Greater \r\n'}
+Data {'IR: 1414.67 V Angle: 51 \r\nIR Greater \r\n'}
+Data {'IR: 1429.52 V Angle: 52 \r\nIR Greater \r\n'}
+Data {'IR: 1412.67 V Angle: 53 \r\nIR Greater \r\n'}
+Data {'IR: 1098.55 V Angle: 54 \r\nIR Greater \r\n'}
+Data {'IR: 1105.27 V Angle: 55 \r\nIR Greater \r\n'}
+Data {'IR: 1096.78 V Angle: 56 \r\nIR Greater \r\n'}
+Data {'IR: 701.70 V Angle: 57 \r\nIR Lesser \r\n'}
+Data {'Ping: 28.25 \r\n'}
+Data {'Ping: 29.91 \r\n'}
+Data {'Ping: 29.96 \r\n'}
+Data {'Ping: 29.95 \r\n'}
+Data {'Ping: 29.96 \r\n'}
+Data {'Ping: 29.57 \r\n'}
+Data {'Ping: 29.60 \r\n'}
+Data {'ANGLE 43 DIST 2.96 WIDTH 13.12\n'}
+Data {'IR: 1375.32 V Angle: 58 \r\nIR Lesser \r\n'}
+Data {'IR: 1382.51 V Angle: 59 \r\nIR Lesser \r\n'}
+Data {'IR: 1382.45 V Angle: 60 \r\nIR Greater \r\n'}
+Data {'IR: 1397.93 V Angle: 61 \r\nIR Greater \r\n'}
+Data {'IR: 1400.77 V Angle: 62 \r\nIR Greater \r\n'}
+Data {'IR: 1401.21 V Angle: 63 \r\nIR Greater \r\n'}
+Data {'IR: 1013.76 V Angle: 64 \r\nIR Lesser \r\n'}
+Data {'Ping: 29.73 \r\n'}
+Data {'Ping: 29.32 \r\n'}
+Data {'Ping: 29.32 \r\n'}
+Data {'Ping: 29.32 \r\n'}
+Data {'Ping: 29.32 \r\n'}
+Data {'Ping: 29.31 \r\n'}
+Data {'Ping: 29.39 \r\n'}
+Data {'IR: 784.21 V Angle: 65 \r\nIR Lesser \r\n'}
+Data {'IR: 796.05 V Angle: 66 \r\nIR Lesser \r\n'}
+Data {'IR: 796.28 V Angle: 67 \r\nIR Lesser \r\n'}
+Data {'IR: 805.35 V Angle: 68 \r\nIR Lesser \r\n'}
+Data {'IR: 818.19 V Angle: 69 \r\nIR Lesser \r\n'}
+Data {'IR: 819.10 V Angle: 70 \r\nIR Lesser \r\n'}
+Data {'IR: 819.19 V Angle: 71 \r\nIR Lesser \r\n'}
+Data {'IR: 890.39 V Angle: 72 \r\nIR Lesser \r\n'}
+Data {'IR: 874.25 V Angle: 73 \r\nIR Lesser \r\n'}
+Data {'IR: 879.07 V Angle: 74 \r\nIR Lesser \r\n'}
+Data {'IR: 879.40 V Angle: 75 \r\nIR Lesser \r\n'}
+Data {'IR: 882.65 V Angle: 76 \r\nIR Lesser \r\n'}
+Data {'IR: 843.36 V Angle: 77 \r\nIR Lesser \r\n'}
+Data {'IR: 849.97 V Angle: 78 \r\nIR Lesser \r\n'}
+Data {'IR: 847.22 V Angle: 79 \r\nIR Lesser \r\n'}
+Data {'IR: 845.28 V Angle: 80 \r\nIR Lesser \r\n'}
+Data {'IR: 847.73 V Angle: 81 \r\nIR Lesser \r\n'}
+Data {'IR: 839.16 V Angle: 82 \r\nIR Lesser \r\n'}
+Data {'IR: 618.25 V Angle: 83 \r\nIR Lesser \r\n'}
+Data {'IR: 621.11 V Angle: 84 \r\nIR Lesser \r\n'}
+Data {'IR: 641.77 V Angle: 85 \r\nIR Lesser \r\n'}
+Data {'IR: 539.72 V Angle: 86 \r\nIR Lesser \r\n'}
+Data {'IR: 535.08 V Angle: 87 \r\nIR Lesser \r\n'}
+Data {'IR: 531.48 V Angle: 88 \r\nIR Lesser \r\n'}
+Data {'IR: 527.84 V Angle: 89 \r\nIR Lesser \r\n'}
+Data {'IR: 527.47 V Angle: 90 \r\nIR Lesser \r\n'}
+Data {'IR: 526.84 V Angle: 91 \r\nIR Lesser \r\n'}
+Data {'IR: 531.40 V Angle: 92 \r\nIR Lesser \r\n'}
+Data {'IR: 534.57 V Angle: 93 \r\nIR Lesser \r\n'}
+Data {'IR: 527.57 V Angle: 94 \r\nIR Lesser \r\n'}
+Data {'IR: 555.06 V Angle: 95 \r\nIR Lesser \r\n'}
+Data {'IR: 532.73 V Angle: 96 \r\nIR Lesser \r\n'}
+Data {'IR: 530.89 V Angle: 97 \r\nIR Lesser \r\n'}
+Data {'IR: 529.15 V Angle: 98 \r\nIR Lesser \r\n'}
+Data {'IR: 530.26 V Angle: 99 \r\nIR Lesser \r\n'}
+Data {'IR: 533.73 V Angle: 100 \r\nIR Lesser \r\n'}
+Data {'IR: 549.42 V Angle: 101 \r\nIR Lesser \r\n'}
+Data {'IR: 536.86 V Angle: 102 \r\nIR Lesser \r\n'}
+Data {'IR: 638.55 V Angle: 103 \r\nIR Lesser \r\n'}
+Data {'IR: 639.00 V Angle: 104 \r\nIR Lesser \r\n'}
+Data {'IR: 639.99 V Angle: 105 \r\nIR Lesser \r\n'}
+Data {'IR: 925.46 V Angle: 106 \r\nIR Lesser \r\n'}
+Data {'IR: 919.55 V Angle: 107 \r\nIR Lesser \r\n'}
+Data {'IR: 929.27 V Angle: 108 \r\nIR Lesser \r\n'}
+Data {'IR: 929.64 V Angle: 109 \r\nIR Lesser \r\n'}
+Data {'IR: 940.55 V Angle: 110 \r\nIR Lesser \r\n'}
+Data {'IR: 948.22 V Angle: 111 \r\nIR Lesser \r\n'}
+Data {'IR: 944.89 V Angle: 112 \r\nIR Lesser \r\n'}
+Data {'IR: 945.75 V Angle: 113 \r\nIR Lesser \r\n'}
+Data {'IR: 956.88 V Angle: 114 \r\nIR Lesser \r\n'}
+Data {'IR: 962.16 V Angle: 115 \r\nIR Lesser \r\n'}
+Data {'IR: 954.44 V Angle: 116 \r\nIR Lesser \r\n'}
+Data {'IR: 946.19 V Angle: 117 \r\nIR Lesser \r\n'}
+Data {'IR: 944.97 V Angle: 118 \r\nIR Lesser \r\n'}
+Data {'IR: 957.11 V Angle: 119 \r\nIR Lesser \r\n'}
+Data {'IR: 943.39 V Angle: 120 \r\nIR Lesser \r\n'}
+Data {'IR: 934.35 V Angle: 121 \r\nIR Lesser \r\n'}
+Data {'IR: 921.56 V Angle: 122 \r\nIR Lesser \r\n'}
+Data {'IR: 929.63 V Angle: 123 \r\nIR Lesser \r\n'}
+Data {'IR: 946.67 V Angle: 124 \r\nIR Lesser \r\n'}
+Data {'IR: 928.80 V Angle: 125 \r\nIR Lesser \r\n'}
+Data {'IR: 935.20 V Angle: 126 \r\nIR Lesser \r\n'}
+Data {'IR: 935.04 V Angle: 127 \r\nIR Lesser \r\n'}
+Data {'IR: 885.17 V Angle: 128 \r\nIR Lesser \r\n'}
+Data {'IR: 883.03 V Angle: 129 \r\nIR Lesser \r\n'}
+Data {'IR: 877.30 V Angle: 130 \r\nIR Lesser \r\n'}
+Data {'IR: 795.20 V Angle: 131 \r\nIR Lesser \r\n'}
+Data {'IR: 797.93 V Angle: 132 \r\nIR Lesser \r\n'}
+Data {'IR: 807.83 V Angle: 133 \r\nIR Lesser \r\n'}
+Data {'IR: 739.67 V Angle: 134 \r\nIR Lesser \r\n'}
+Data {'IR: 724.99 V Angle: 135 \r\nIR Lesser \r\n'}
+Data {'IR: 677.68 V Angle: 136 \r\nIR Lesser \r\n'}
+Data {'IR: 687.30 V Angle: 137 \r\nIR Lesser \r\n'}
+Data {'IR: 683.60 V Angle: 138 \r\nIR Lesser \r\n'}
+Data {'IR: 1151.62 V Angle: 139 \r\nIR Lesser \r\n'}
+Data {'IR: 1148.02 V Angle: 140 \r\nIR Lesser \r\n'}
+Data {'IR: 1155.04 V Angle: 141 \r\nIR Greater \r\n'}
+Data {'IR: 1645.12 V Angle: 142 \r\nIR Greater \r\n'}
+Data {'IR: 1641.74 V Angle: 143 \r\nIR Greater \r\n'}
+Data {'IR: 1648.01 V Angle: 144 \r\nIR Greater \r\n'}
+Data {'IR: 1620.88 V Angle: 145 \r\nIR Greater \r\n'}
+Data {'IR: 1630.28 V Angle: 146 \r\nIR Greater \r\n'}
+Data {'IR: 1624.81 V Angle: 147 \r\nIR Greater \r\n'}
+Data {'IR: 1605.16 V Angle: 148 \r\nIR Greater \r\n'}
+Data {'IR: 1610.83 V Angle: 149 \r\nIR Greater \r\n'}
+Data {'IR: 1531.34 V Angle: 150 \r\nIR Greater \r\n'}
+Data {'IR: 1538.34 V Angle: 151 \r\nIR Greater \r\n'}
+Data {'IR: 1531.27 V Angle: 152 \r\nIR Greater \r\n'}
+Data {'IR: 1452.19 V Angle: 153 \r\nIR Greater \r\n'}
+Data {'IR: 1454.26 V Angle: 154 \r\nIR Greater \r\n'}
+Data {'IR: 1447.33 V Angle: 155 \r\nIR Greater \r\n'}
+Data {'IR: 1405.59 V Angle: 156 \r\nIR Greater \r\n'}
+Data {'IR: 1397.72 V Angle: 157 \r\nIR Greater \r\n'}
+Data {'IR: 1390.49 V Angle: 158 \r\nIR Greater \r\n'}
+Data {'IR: 1333.84 V Angle: 159 \r\nIR Greater \r\n'}
+Data {'IR: 1314.71 V Angle: 160 \r\nIR Greater \r\n'}
+Data {'IR: 1316.38 V Angle: 161 \r\nIR Greater \r\n'}
+Data {'IR: 1278.01 V Angle: 162 \r\nIR Greater \r\n'}
+Data {'IR: 1259.20 V Angle: 163 \r\nIR Greater \r\n'}
+Data {'IR: 1262.58 V Angle: 164 \r\nIR Greater \r\n'}
+Data {'IR: 1257.69 V Angle: 165 \r\nIR Greater \r\n'}
+Data {'IR: 1268.18 V Angle: 166 \r\nIR Greater \r\n'}
+Data {'IR: 1091.48 V Angle: 167 \r\nIR Greater \r\n'}
+Data {'IR: 1090.27 V Angle: 168 \r\nIR Greater \r\n'}
+Data {'IR: 1096.21 V Angle: 169 \r\nIR Greater \r\n'}
+Data {'IR: 758.10 V Angle: 170 \r\nIR Lesser \r\n'}
+Data {'Ping: 176.10 \r\n'}
+Data {'Ping: 28.15 \r\n'}
+Data {'Ping: 28.15 \r\n'}
+Data {'Ping: 28.15 \r\n'}
+Data {'Ping: 28.16 \r\n'}
+Data {'Ping: 27.72 \r\n'}
+Data {'Ping: 52.74 \r\n'}
+Data {'ANGLE 155 DIST 5.27 WIDTH 26.30\n'}
+Data {'IR: 1331.19 V Angle: 171 \r\nIR Lesser \r\n'}
+Data {'IR: 1319.41 V Angle: 172 \r\nIR Lesser \r\n'}
+Data {'IR: 1315.98 V Angle: 173 \r\nIR Greater \r\n'}
+Data {'IR: 1322.60 V Angle: 174 \r\nIR Greater \r\n'}
+Data {'IR: 1315.70 V Angle: 175 \r\nIR Greater \r\n'}
+Data {'IR: 1243.95 V Angle: 176 \r\nIR Greater \r\n'}
+Data {'IR: 1245.41 V Angle: 177 \r\nIR Greater \r\n'}
+Data {'IR: 1240.32 V Angle: 178 \r\nIR Greater \r\n'}
+Data {'IR: 826.34 V Angle: 179 \r\nIR Lesser \r\n'}
+Data {'Ping: 176.88 \r\n'}
+Data {'Ping: 176.10 \r\n'}
+Data {'Ping: 175.63 \r\n'}
+Data {'Ping: 175.65 \r\n'}
+Data {'Ping: 176.41 \r\n'}
+Data {'Ping: 176.10 \r\n'}
+Data {'Ping: 176.13 \r\n'}
+Data {'ANGLE 175 DIST 17.61 WIDTH 15.38\n'}
+Data {'IR: 637.85 V Angle: 180 \r\nIR Lesser \r\nEND\n'}
+Saved 3D map to X:\CprE288Workspace\Lab7\cybot_3d_map.png
+Data {'scan\n'}
+Data {'POS  5.50 9.50 0.00 \n'}
+Saved 3D map to X:\CprE288Workspace\Lab7\cybot_3d_map.png
+Data {'scan\n'}
+Data {'POS  5.50 9.50 0.33 \n'}
+Saved 3D map to X:\CprE288Workspace\Lab7\cybot_3d_map.png
+Data {'quit\n'}
+Receive error: [WinError 10038] An operation was attempted on something that is not a socketReceive error: [WinError 10038] An operation was attempted on something that is not a socketReceive error: [WinError 10038] An operation was attempted on something that is not a socket
+
+
+PS X:\CprE288Workspace\Lab7> ^C
+PS X:\CprE288Workspace\Lab7>
+PS X:\CprE288Workspace\Lab7>  x:; cd 'x:\CprE288Workspace\Lab7'; & 'c:\Program Files\Python312\python.exe' 'c:\Users\sumedhs\.vscode\extensions\ms-python.debugpy-2024.8.0-win32-x64\bundled\libs\debugpy\adapter/../..\debugpy\launcher' '57836' '--' 'X:\CprE288Workspace\Lab7\cybotgui.py' 
+Data {'r\n'}
+Data {'scan\n'}
+Data {'Calibrated to: 1045.40 \r\n'}
+Data {'IR: 640.44 V Angle: 0 \r\nIR Lesser \r\n'}
+Data {'IR: 628.16 V Angle: 1 \r\nIR Lesser \r\n'}
+Data {'IR: 662.18 V Angle: 2 \r\nIR Lesser \r\n'}
+Data {'IR: 659.73 V Angle: 3 \r\nIR Lesser \r\n'}
+Data {'IR: 634.82 V Angle: 4 \r\nIR Lesser \r\n'}
+Data {'IR: 639.98 V Angle: 5 \r\nIR Lesser \r\n'}
+Data {'IR: 635.52 V Angle: 6 \r\nIR Lesser \r\n'}
+Data {'IR: 517.76 V Angle: 7 \r\nIR Lesser \r\n'}
+Data {'IR: 520.82 V Angle: 8 \r\nIR Lesser \r\n'}
+Data {'IR: 520.66 V Angle: 9 \r\nIR Lesser \r\n'}
+Data {'IR: 563.98 V Angle: 10 \r\nIR Lesser \r\n'}
+Data {'IR: 561.56 V Angle: 11 \r\nIR Lesser \r\n'}
+Data {'IR: 563.15 V Angle: 12 \r\nIR Lesser \r\n'}
+Data {'IR: 601.15 V Angle: 13 \r\nIR Lesser \r\n'}
+Data {'IR: 599.26 V Angle: 14 \r\nIR Lesser \r\n'}
+Data {'IR: 599.66 V Angle: 15 \r\nIR Lesser \r\n'}
+Data {'IR: 767.35 V Angle: 16 \r\nIR Lesser \r\n'}
+Data {'IR: 751.55 V Angle: 17 \r\nIR Lesser \r\n'}
+Data {'IR: 751.38 V Angle: 18 \r\nIR Lesser \r\n'}
+Data {'IR: 634.89 V Angle: 19 \r\nIR Lesser \r\n'}
+Data {'IR: 636.94 V Angle: 20 \r\nIR Lesser \r\n'}
+Data {'IR: 602.36 V Angle: 21 \r\nIR Lesser \r\n'}
+Data {'IR: 593.49 V Angle: 22 \r\nIR Lesser \r\n'}
+Data {'IR: 605.75 V Angle: 23 \r\nIR Lesser \r\n'}
+Data {'IR: 904.94 V Angle: 24 \r\nIR Lesser \r\n'}
+Data {'IR: 897.36 V Angle: 25 \r\nIR Lesser \r\n'}
+Data {'IR: 905.05 V Angle: 26 \r\nIR Lesser \r\n'}
+Data {'IR: 1011.86 V Angle: 27 \r\nIR Lesser \r\n'}
+Data {'IR: 1020.55 V Angle: 28 \r\nIR Lesser \r\n'}
+Data {'IR: 1030.68 V Angle: 29 \r\nIR Lesser \r\n'}
+Data {'IR: 1100.93 V Angle: 30 \r\nIR Lesser \r\n'}
+Data {'IR: 1094.86 V Angle: 31 \r\nIR Lesser \r\n'}
+Data {'IR: 1096.12 V Angle: 32 \r\nIR Greater \r\n'}
+Data {'IR: 1135.89 V Angle: 33 \r\nIR Greater \r\n'}
+Data {'IR: 1129.19 V Angle: 34 \r\nIR Greater \r\n'}
+Data {'IR: 1147.08 V Angle: 35 \r\nIR Greater \r\n'}
+Data {'IR: 1156.82 V Angle: 36 \r\nIR Greater \r\n'}
+Data {'IR: 1154.72 V Angle: 37 \r\nIR Greater \r\n'}
+Data {'IR: 1209.86 V Angle: 38 \r\nIR Greater \r\n'}
+Data {'IR: 1214.39 V Angle: 39 \r\nIR Greater \r\n'}
+Data {'IR: 1229.77 V Angle: 40 \r\nIR Greater \r\n'}
+Data {'IR: 1285.04 V Angle: 41 \r\nIR Greater \r\n'}
+Data {'IR: 1295.43 V Angle: 42 \r\nIR Greater \r\n'}
+Data {'IR: 1287.66 V Angle: 43 \r\nIR Greater \r\n'}
+Data {'IR: 1303.26 V Angle: 44 \r\nIR Greater \r\n'}
+Data {'IR: 1306.09 V Angle: 45 \r\nIR Greater \r\n'}
+Data {'IR: 1306.67 V Angle: 46 \r\nIR Greater \r\n'}
+Data {'IR: 1366.18 V Angle: 47 \r\nIR Greater \r\n'}
+Data {'IR: 1357.40 V Angle: 48 \r\nIR Greater \r\n'}
+Data {'IR: 1394.80 V Angle: 49 \r\nIR Greater \r\n'}
+Data {'IR: 1399.78 V Angle: 50 \r\nIR Greater \r\n'}
+Data {'IR: 1409.99 V Angle: 51 \r\nIR Greater \r\n'}
+Data {'IR: 1360.59 V Angle: 52 \r\nIR Greater \r\n'}
+Data {'IR: 1364.22 V Angle: 53 \r\nIR Greater \r\n'}
+Data {'IR: 1356.29 V Angle: 54 \r\nIR Greater \r\n'}
+Data {'IR: 841.02 V Angle: 55 \r\nIR Lesser \r\n'}
+Data {'Ping: 28.70 \r\n'}
+Data {'Ping: 29.52 \r\n'}
+Data {'Ping: 29.96 \r\n'}
+Data {'Ping: 29.52 \r\n'}
+Data {'Ping: 29.51 \r\n'}
+Data {'Ping: 29.95 \r\n'}
+Data {'Ping: 29.52 \r\n'}
+Data {'ANGLE 43 DIST 2.95 WIDTH 11.48\n'}
+Data {'IR: 1377.74 V Angle: 56 \r\nIR Lesser \r\n'}
+Data {'IR: 1375.80 V Angle: 57 \r\nIR Lesser \r\n'}
+Data {'IR: 1401.78 V Angle: 58 \r\nIR Greater \r\n'}
+Data {'IR: 1398.10 V Angle: 59 \r\nIR Greater \r\n'}
+Data {'IR: 1396.03 V Angle: 60 \r\nIR Greater \r\n'}
+Data {'IR: 1401.47 V Angle: 61 \r\nIR Greater \r\n'}
+Data {'IR: 840.56 V Angle: 62 \r\nIR Lesser \r\n'}
+Data {'Ping: 29.72 \r\n'}
+Data {'Ping: 31.45 \r\n'}
+Data {'Ping: 31.92 \r\n'}
+Data {'Ping: 31.45 \r\n'}
+Data {'Ping: 31.46 \r\n'}
+Data {'Ping: 31.45 \r\n'}
+Data {'Ping: 31.24 \r\n'}
+Data {'IR: 787.50 V Angle: 63 \r\nIR Lesser \r\n'}
+Data {'IR: 808.63 V Angle: 64 \r\nIR Lesser \r\n'}
+Data {'IR: 812.24 V Angle: 65 \r\nIR Lesser \r\n'}
+Data {'IR: 793.96 V Angle: 66 \r\nIR Lesser \r\n'}
+Data {'IR: 799.91 V Angle: 67 \r\nIR Lesser \r\n'}
+Data {'IR: 800.36 V Angle: 68 \r\nIR Lesser \r\n'}
+Data {'IR: 842.62 V Angle: 69 \r\nIR Lesser \r\n'}
+Data {'IR: 839.74 V Angle: 70 \r\nIR Lesser \r\n'}
+Data {'IR: 843.67 V Angle: 71 \r\nIR Lesser \r\n'}
+Data {'IR: 909.70 V Angle: 72 \r\nIR Lesser \r\n'}
+Data {'IR: 915.60 V Angle: 73 \r\nIR Lesser \r\n'}
+Data {'IR: 912.28 V Angle: 74 \r\nIR Lesser \r\n'}
+Data {'IR: 878.14 V Angle: 75 \r\nIR Lesser \r\n'}
+Data {'IR: 874.34 V Angle: 76 \r\nIR Lesser \r\n'}
+Data {'IR: 871.69 V Angle: 77 \r\nIR Lesser \r\n'}
+Data {'IR: 839.64 V Angle: 78 \r\nIR Lesser \r\n'}
+Data {'IR: 845.00 V Angle: 79 \r\nIR Lesser \r\n'}
+Data {'IR: 852.15 V Angle: 80 \r\nIR Lesser \r\n'}
+Data {'IR: 798.66 V Angle: 81 \r\nIR Lesser \r\n'}
+Data {'IR: 812.64 V Angle: 82 \r\nIR Lesser \r\n'}
+Data {'IR: 650.97 V Angle: 83 \r\nIR Lesser \r\n'}
+Data {'IR: 600.07 V Angle: 84 \r\nIR Lesser \r\n'}
+Data {'IR: 597.02 V Angle: 85 \r\nIR Lesser \r\n'}
+Data {'IR: 527.22 V Angle: 86 \r\nIR Lesser \r\n'}
+Data {'IR: 526.04 V Angle: 87 \r\nIR Lesser \r\n'}
+Data {'IR: 556.81 V Angle: 88 \r\nIR Lesser \r\n'}
+Data {'IR: 527.10 V Angle: 89 \r\nIR Lesser \r\n'}
+Data {'IR: 540.00 V Angle: 90 \r\nIR Lesser \r\n'}
+Data {'IR: 556.07 V Angle: 91 \r\nIR Lesser \r\n'}
+Data {'IR: 527.55 V Angle: 92 \r\nIR Lesser \r\n'}
+Data {'IR: 540.73 V Angle: 93 \r\nIR Lesser \r\n'}
+Data {'IR: 528.22 V Angle: 94 \r\nIR Lesser \r\n'}
+Data {'IR: 528.12 V Angle: 95 \r\nIR Lesser \r\n'}
+Data {'IR: 531.71 V Angle: 96 \r\nIR Lesser \r\n'}
+Data {'IR: 558.12 V Angle: 97 \r\nIR Lesser \r\n'}
+Data {'IR: 552.50 V Angle: 98 \r\nIR Lesser \r\n'}
+Data {'IR: 551.17 V Angle: 99 \r\nIR Lesser \r\n'}
+Data {'IR: 544.49 V Angle: 100 \r\nIR Lesser \r\n'}
+Data {'IR: 543.61 V Angle: 101 \r\nIR Lesser \r\n'}
+Data {'IR: 543.02 V Angle: 102 \r\nIR Lesser \r\n'}
+Data {'IR: 701.43 V Angle: 103 \r\nIR Lesser \r\n'}
+Data {'IR: 705.44 V Angle: 104 \r\nIR Lesser \r\n'}
+Data {'IR: 698.80 V Angle: 105 \r\nIR Lesser \r\n'}
+Data {'IR: 921.28 V Angle: 106 \r\nIR Lesser \r\n'}
+Data {'IR: 931.75 V Angle: 107 \r\nIR Lesser \r\n'}
+Data {'IR: 932.50 V Angle: 108 \r\nIR Lesser \r\n'}
+Data {'IR: 951.83 V Angle: 109 \r\nIR Lesser \r\n'}
+Data {'IR: 928.50 V Angle: 110 \r\nIR Lesser \r\n'}
+Data {'IR: 928.47 V Angle: 111 \r\nIR Lesser \r\n'}
+Data {'IR: 957.16 V Angle: 112 \r\nIR Lesser \r\n'}
+Data {'IR: 972.05 V Angle: 113 \r\nIR Lesser \r\n'}
+Data {'IR: 953.58 V Angle: 114 \r\nIR Lesser \r\n'}
+Data {'IR: 943.83 V Angle: 115 \r\nIR Lesser \r\n'}
+Data {'IR: 969.58 V Angle: 116 \r\nIR Lesser \r\n'}
+Data {'IR: 947.02 V Angle: 117 \r\nIR Lesser \r\n'}
+Data {'IR: 955.95 V Angle: 118 \r\nIR Lesser \r\n'}
+Data {'IR: 943.59 V Angle: 119 \r\nIR Lesser \r\n'}
+Data {'IR: 930.98 V Angle: 120 \r\nIR Lesser \r\n'}
+Data {'IR: 940.42 V Angle: 121 \r\nIR Lesser \r\n'}
+Data {'IR: 947.35 V Angle: 122 \r\nIR Lesser \r\n'}
+Data {'IR: 929.17 V Angle: 123 \r\nIR Lesser \r\n'}
+Data {'IR: 921.65 V Angle: 124 \r\nIR Lesser \r\n'}
+Data {'IR: 925.71 V Angle: 125 \r\nIR Lesser \r\n'}
+Data {'IR: 959.60 V Angle: 126 \r\nIR Lesser \r\n'}
+Data {'IR: 963.96 V Angle: 127 \r\nIR Lesser \r\n'}
+Data {'IR: 933.27 V Angle: 128 \r\nIR Lesser \r\n'}
+Data {'IR: 875.85 V Angle: 129 \r\nIR Lesser \r\n'}
+Data {'IR: 876.90 V Angle: 130 \r\nIR Lesser \r\n'}
+Data {'IR: 773.07 V Angle: 131 \r\nIR Lesser \r\n'}
+Data {'IR: 791.73 V Angle: 132 \r\nIR Lesser \r\n'}
+Data {'IR: 771.15 V Angle: 133 \r\nIR Lesser \r\n'}
+Data {'IR: 700.91 V Angle: 134 \r\nIR Lesser \r\n'}
+Data {'IR: 706.62 V Angle: 135 \r\nIR Lesser \r\n'}
+Data {'IR: 714.62 V Angle: 136 \r\nIR Lesser \r\n'}
+Data {'IR: 755.56 V Angle: 137 \r\nIR Lesser \r\n'}
+Data {'IR: 751.74 V Angle: 138 \r\nIR Lesser \r\n'}
+Data {'IR: 755.57 V Angle: 139 \r\nIR Lesser \r\n'}
+Data {'IR: 1336.06 V Angle: 140 \r\nIR Lesser \r\n'}
+Data {'IR: 1320.48 V Angle: 141 \r\nIR Lesser \r\n'}
+Data {'IR: 1318.09 V Angle: 142 \r\nIR Greater \r\n'}
+Data {'IR: 1657.40 V Angle: 143 \r\nIR Greater \r\n'}
+Data {'IR: 1640.07 V Angle: 144 \r\nIR Greater \r\n'}
+Data {'IR: 1641.18 V Angle: 145 \r\nIR Greater \r\n'}
+Data {'IR: 1648.46 V Angle: 146 \r\nIR Greater \r\n'}
+Data {'IR: 1640.57 V Angle: 147 \r\nIR Greater \r\n'}
+Data {'IR: 1587.58 V Angle: 148 \r\nIR Greater \r\n'}
+Data {'IR: 1592.19 V Angle: 149 \r\nIR Greater \r\n'}
+Data {'IR: 1591.60 V Angle: 150 \r\nIR Greater \r\n'}
+Data {'IR: 1532.50 V Angle: 151 \r\nIR Greater \r\n'}
+Data {'IR: 1527.76 V Angle: 152 \r\nIR Greater \r\n'}
+Data {'IR: 1534.97 V Angle: 153 \r\nIR Greater \r\n'}
+Data {'IR: 1451.14 V Angle: 154 \r\nIR Greater \r\n'}
+Data {'IR: 1451.41 V Angle: 155 \r\nIR Greater \r\n'}
+Data {'IR: 1469.93 V Angle: 156 \r\nIR Greater \r\n'}
+Data {'IR: 1389.58 V Angle: 157 \r\nIR Greater \r\n'}
+Data {'IR: 1397.29 V Angle: 158 \r\nIR Greater \r\n'}
+Data {'IR: 1317.86 V Angle: 159 \r\nIR Greater \r\n'}
+Data {'IR: 1317.19 V Angle: 160 \r\nIR Greater \r\n'}
+Data {'IR: 1321.90 V Angle: 161 \r\nIR Greater \r\n'}
+Data {'IR: 1262.87 V Angle: 162 \r\nIR Greater \r\n'}
+Data {'IR: 1267.51 V Angle: 163 \r\nIR Greater \r\n'}
+Data {'IR: 1261.64 V Angle: 164 \r\nIR Greater \r\n'}
+Data {'IR: 1185.13 V Angle: 165 \r\nIR Greater \r\n'}
+Data {'IR: 1188.40 V Angle: 166 \r\nIR Greater \r\n'}
+Data {'IR: 1180.17 V Angle: 167 \r\nIR Greater \r\n'}
+Data {'IR: 1117.77 V Angle: 168 \r\nIR Greater \r\n'}
+Data {'IR: 1109.38 V Angle: 169 \r\nIR Greater \r\n'}
+Data {'IR: 852.53 V Angle: 170 \r\nIR Lesser \r\n'}
+Data {'Ping: 176.09 \r\n'}
+Data {'Ping: 28.10 \r\n'}
+Data {'Ping: 28.11 \r\n'}
+Data {'Ping: 28.11 \r\n'}
+Data {'Ping: 28.10 \r\n'}
+Data {'Ping: 28.11 \r\n'}
+Data {'Ping: 52.77 \r\nANGLE 155 DIST 5.28 WIDTH 25.34\n'}
+Data {'IR: 1338.38 V Angle: 171 \r\nIR Lesser \r\n'}
+Data {'IR: 1335.07 V Angle: 172 \r\nIR Lesser \r\n'}
+Data {'IR: 1343.21 V Angle: 173 \r\nIR Greater \r\n'}
+Data {'IR: 1280.53 V Angle: 174 \r\nIR Greater \r\n'}
+Data {'IR: 1279.00 V Angle: 175 \r\nIR Greater \r\n'}
+Data {'IR: 1300.60 V Angle: 176 \r\nIR Greater \r\n'}
+Data {'IR: 1047.79 V Angle: 177 \r\nIR Greater \r\n'}
+Data {'IR: 1050.14 V Angle: 178 \r\nIR Greater \r\n'}
+Data {'IR: 1048.89 V Angle: 179 \r\nIR Greater \r\n'}
+Data {'IR: 817.91 V Angle: 180 \r\nIR Lesser \r\n'}
+Data {'Ping: 175.44 \r\n'}
+Data {'Ping: 174.10 \r\n'}
+Data {'Ping: 176.09 \r\n'}
+Data {'Ping: 175.23 \r\n'}
+Data {'Ping: 176.42 \r\n'}
+Data {'Ping: 175.56 \r\n'}
+Data {'Ping: 175.47 \r\n'}
+Data {'ANGLE 176 DIST 17.55 WIDTH 18.39\nEND\n'}
+Saved 3D map to X:\CprE288Workspace\Lab7\cybot_3d_map.png
+Data {'w\n'}
+Data {'POS  5.50 9.50 -0.22 \n'}
+Saved 3D map to X:\CprE288Workspace\Lab7\cybot_3d_map.png
+Data {'w\n'}
+Data {'POS  5.50 9.50 -0.22 \n'}
+Saved 3D map to X:\CprE288Workspace\Lab7\cybot_3d_map.png
+Receive error: timed out

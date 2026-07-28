@@ -1,0 +1,63 @@
+/**
+ * @brief Check if any target (moving or stationary) is detected
+ * @return true if any target is present
+ */
+bool ld2410_presenceDetected(void) {
+    return (sensor_data.target_type != 0);
+}
+
+/**
+ * @brief Check if a stationary target is detected
+ * @return true if stationary target is present
+ */
+bool ld2410_stationaryTargetDetected(void) {
+    return ((sensor_data.target_type & 0x02) && 
+           (sensor_data.stationary_target_distance > 0) &&
+           (sensor_data.stationary_target_energy > 0));
+}
+
+/**
+ * @brief Get distance to stationary target in centimeters
+ * @return Distance in cm (0-65535)
+ */
+uint16_t ld2410_stationaryTargetDistance(void) {
+    return sensor_data.stationary_target_distance;
+}
+
+/**
+ * @brief Get energy level of stationary target
+ * @return Energy level (0-100)
+ */
+uint8_t ld2410_stationaryTargetEnergy(void) {
+    // Clamp value to 0-100 range
+    return (sensor_data.stationary_target_energy > 100) ? 
+           100 : sensor_data.stationary_target_energy;
+}
+
+/**
+ * @brief Check if a moving target is detected
+ * @return true if moving target is present
+ */
+bool ld2410_movingTargetDetected(void) {
+    return ((sensor_data.target_type & 0x01) && 
+           (sensor_data.moving_target_distance > 0) &&
+           (sensor_data.moving_target_energy > 0));
+}
+
+/**
+ * @brief Get distance to moving target in centimeters
+ * @return Distance in cm (0-65535)
+ */
+uint16_t ld2410_movingTargetDistance(void) {
+    return sensor_data.moving_target_distance;
+}
+
+/**
+ * @brief Get energy level of moving target
+ * @return Energy level (0-100)
+ */
+uint8_t ld2410_movingTargetEnergy(void) {
+    // Clamp value to 0-100 range
+    return (sensor_data.moving_target_energy > 100) ? 
+           100 : sensor_data.moving_target_energy;
+}

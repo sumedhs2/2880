@@ -1,0 +1,108 @@
+void ADC_Init(void) {
+    SYSCTL_RCGCADC_R |= 0x01;    // Enable ADC0
+    SYSCTL_RCGCGPIO_R |= 0x02;   // Enable clock for Port B
+    while ((SYSCTL_PRGPIO_R & 0x02) == 0);  // Wait for GPIOB
+
+    GPIO_PORTB_DIR_R &= ~0x30;   // Set PB4 as input & set PB5 as input
+    GPIO_PORTB_AFSEL_R |= 0x30;  // Enable alternate function
+    GPIO_PORTB_DEN_R &= ~0x30;   // Disable digital function
+    GPIO_PORTB_AMSEL_R |= 0x30;  // Enable analog mode
+
+    ADC0_ACTSS_R &= ~0x04;       // Disable SS2
+    ADC0_EMUX_R &= ~0x0F00;      // Software trigger
+    ADC0_SSMUX2_R = (10<<0)|(11<<4); // Channel AIN10 (PB4) and AIN11 (PB5)
+    ADC0_SSCTL2_R = 0x0060;        // Two samples, set END0, enable interrupt
+    ADC0_ACTSS_R |= 0x04;        // Enable SS2
+}
+uint16_t ADC_Read(uint16_t *result10, uint16_t *result11) {
+    ADC0_PSSI_R = 0x04;          // Start conversion on SS3
+    while ((ADC0_RIS_R & 0x04) == 0);  // Wait for conversion
+    *result10 = ADC0_SSFIFO2_R & 0xFFF; // Read 12-bit result
+	*result11 = ADC0_SSFIFO2_R & 0xFFF; // Read 12-bit result
+    ADC0_ISC_R = 0x04;           // Clear interrupt flag
+   
+}
+void ADC_GetVoltage(void) {
+	uint16_t raw10, raw11;
+	ADC_Read2(&raw10, &raw11);
+    voltagePressure = (rawPressure * 3.3) / 4096.0; // assume they are global floats
+	voltageTemperature = (rawTemperature * 3.3) / 4096.0;// assume they are global floats
+}
+void ADC_Calibratepress(float *m, float*b){
+	//Implement based on what the datasheet says. Likely a linear power model like in lab 8 for the ir sensor
+	}
+	void ADC_Calibratetemp(float *x, float*y){
+	//Implement based on what the datasheet says. Likely a linear power model like in lab 8 for the ir sensor
+	}
+	
+void uart_init(void){
+  // Enable clock to GPIO Port B
+  SYSCTL_RCGCGPIO_R |= 0x02;
+
+  // Enable clock to UART1
+  SYSCTL_RCGCUART_R |= 0x02;
+
+  // Wait for peripherals to be ready
+  while ((SYSCTL_PRGPIO_R & 0x02) == 0) {};
+  while ((SYSCTL_PRUART_R & 0x02) == 0) {};
+
+  // Enable alternate functions on port B pins
+  GPIO_PORTB_AFSEL_R |= 0x03;
+
+  // Enable digital functionality on port B pins
+  GPIO_PORTB_DEN_R |= 0x03;
+
+  // Enable UART1 Rx (PB0) and Tx (PB1)
+  GPIO_PORTB_PCTL_R = (GPIO_PORTB_PCTL_R & ~0x000000FF) | 0x00000011;
+
+  // Calculate baud rate for 115200 with 16 MHz system clock
+  uint16_t iBRD = 8;    // Integer part
+  uint16_t fBRD = 44;   // Fractional part
+
+  // Disable UART1 while setting it up
+  UART1_CTL_R &= ~0x01;
+
+  // Set baud rate
+  UART1_IBRD_R = iBRD;
+  UART1_FBRD_R = fBRD;
+
+  // Set frame: 8 data bits, 1 stop bit, no parity, no FIFO
+  UART1_LCRH_R = 0x60;
+
+  // Use system clock
+  UART1_CC_R = 0x0;
+
+  // Enable UART1, RX, and TX
+  UART1_CTL_R = 0x301;
+}
+
+void uart_sendByte(char data) {
+  while ((UART1_FR_R & 0x20) != 0); // Wait until Tx buffer is not full
+  UART1_DR_R = data;
+}
+
+char uart_receive(void) {
+  while ((UART1_FR_R & 0x10) != 0); // Wait until Rx buffer is not empty
+  return (char)(UART1_DR_R & 0xFF);
+}
+
+void uart_sendStr(const char *data) {
+  while (*data) {
+    uart_sendByte(*data++);
+  }
+  
+}
+void uart_sendData(float voltagePressure, float voltageTemperature, float m, float y, float b, float x) {
+	float Pressure = ADC_Calculate(voltagePressure,m,b); //TODO
+	float Temperature = ADC_Calculate(voltageTemperature,x,y);	//TODO
+    char pressure_str[20];
+    char temperature_str[20];
+
+   
+    snprintf(pressure_str, "Pressure: %.3f ", Pressure);
+    snprintf(temperature_str, "Temperature: %.3f ", Temperature);
+
+    uart_sendStr(pressure_str);
+    uart_sendStr(temperature_str);
+}
+	

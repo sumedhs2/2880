@@ -1,0 +1,1457 @@
+101.868336 cm
+851 V
+128.621005 cm
+825 V
+124.850790 cm
+1029 V
+118.130379 cm
+747 V
+180.731641 cm
+768 V
+132.319186 cm
+565 V
+162.005077 cm
+855 V
+134.337376 cm
+781 V
+114.573659 cm
+771 V
+140.927287 cm
+699 V
+165.822589 cm
+731 V
+158.276794 cm
+605 V
+137.929567 cm
+707 V
+139.741141 cm
+747 V
+119.338451 cm
+687 V
+118.824391 cm
+747 V
+118.641212 cm
+975 V
+118.542743 cm
+771 V
+118.553493 cm
+761 V
+118.349890 cm
+771 V
+118.154456 cm
+749 V
+118.161336 cm
+939 V
+118.298505 cm
+725 V
+118.125862 cm
+767 V
+118.017285 cm
+755 V
+117.811749 cm
+751 V
+113.412454 cm
+749 V
+95.847525 cm
+755 V
+104.587851 cm
+747 V
+64.958292 cm
+741 V
+64.337590 cm
+775 V
+63.838365 cm
+747 V
+60.500731 cm
+809 V
+60.313898 cm
+869 V
+59.888417 cm
+927 V
+59.500990 cm
+947 V
+59.382095 cm
+1123 V
+58.992303 cm
+983 V
+58.999828 cm
+1165 V
+58.956399 cm
+991 V
+59.292871 cm
+981 V
+59.369626 cm
+1009 V
+59.286636 cm
+995 V
+58.649596 cm
+997 V
+58.117476 cm
+997 V
+58.067810 cm
+901 V
+58.504903 cm
+871 V
+59.812308 cm
+843 V
+57.011095 cm
+864 V
+56.569057 cm
+903 V
+56.433609 cm
+914 V
+56.086817 cm
+889 V
+56.047042 cm
+927 V
+56.046397 cm
+921 V
+56.041667 cm
+985 V
+55.584581 cm
+1043 V
+55.603286 cm
+1058 V
+55.761954 cm
+1059 V
+55.762169 cm
+1059 V
+56.032853 cm
+1041 V
+56.062737 cm
+1227 V
+56.054352 cm
+1039 V
+56.355135 cm
+1049 V
+56.562608 cm
+1347 V
+57.027004 cm
+1023 V
+57.059039 cm
+1019 V
+57.644480 cm
+1001 V
+77.760794 cm
+983 V
+76.789647 cm
+987 V
+76.219472 cm
+1135 V
+76.030058 cm
+920 V
+76.815015 cm
+873 V
+77.326283 cm
+841 V
+76.896716 cm
+807 V
+76.921440 cm
+823 V
+76.936276 cm
+967 V
+77.092148 cm
+803 V
+77.320264 cm
+757 V
+77.510536 cm
+951 V
+78.003526 cm
+816 V
+78.158972 cm
+861 V
+78.427719 cm
+775 V
+79.010362 cm
+755 V
+79.415205 cm
+773 V
+140.697241 cm
+763 V
+140.685632 cm
+763 V
+140.760233 cm
+728 V
+140.879559 cm
+719 V
+141.448657 cm
+719 V
+142.343268 cm
+923 V
+142.491617 cm
+761 V
+142.461301 cm
+723 V
+142.088281 cm
+715 V
+141.764066 cm
+709 V
+141.742566 cm
+721 V
+141.989166 cm
+759 V
+142.273175 cm
+761 V
+142.264581 cm
+785 V
+142.312308 cm
+759 V
+142.343698 cm
+765 V
+Smallest object at 102 degrees, width: 0.00 cm, distance: 56.56 cm
+
+
+
+
+
+
+152.698874 cm
+769 V
+152.652432 cm
+771 V
+152.638678 cm
+771 V
+152.620404 cm
+745 V
+152.629431 cm
+745 V
+152.650714 cm
+747 V
+152.699088 cm
+785 V
+152.731122 cm
+791 V
+152.799493 cm
+791 V
+152.797775 cm
+783 V
+152.770255 cm
+789 V
+152.795407 cm
+811 V
+152.875607 cm
+785 V
+153.160690 cm
+815 V
+153.353760 cm
+795 V
+153.432233 cm
+819 V
+153.504047 cm
+767 V
+153.559299 cm
+809 V
+153.926303 cm
+791 V
+101.350189 cm
+785 V
+65.120399 cm
+755 V
+64.647403 cm
+727 V
+64.159572 cm
+903 V
+63.678622 cm
+709 V
+63.588753 cm
+731 V
+63.461903 cm
+711 V
+63.119840 cm
+707 V
+63.064157 cm
+769 V
+63.018147 cm
+731 V
+63.018147 cm
+851 V
+63.030617 cm
+726 V
+63.020942 cm
+1063 V
+63.021802 cm
+983 V
+63.022016 cm
+965 V
+63.022876 cm
+979 V
+63.015566 cm
+979 V
+63.004602 cm
+931 V
+63.007396 cm
+589 V
+63.011481 cm
+667 V
+63.002021 cm
+611 V
+63.047601 cm
+607 V
+63.104145 cm
+584 V
+63.105866 cm
+671 V
+63.590903 cm
+607 V
+63.633685 cm
+607 V
+63.683351 cm
+607 V
+64.207948 cm
+765 V
+64.252667 cm
+779 V
+64.745872 cm
+571 V
+65.264017 cm
+599 V
+66.293216 cm
+607 V
+307.404541 cm
+581 V
+311.682581 cm
+559 V
+313.825470 cm
+577 V
+218.796013 cm
+593 V
+313.866528 cm
+589 V
+122.115150 cm
+595 V
+73.310112 cm
+561 V
+72.849803 cm
+565 V
+72.568155 cm
+751 V
+72.092363 cm
+563 V
+71.782767 cm
+557 V
+71.699991 cm
+625 V
+71.559383 cm
+569 V
+71.507353 cm
+643 V
+71.506494 cm
+1003 V
+71.417270 cm
+939 V
+71.314070 cm
+923 V
+71.242477 cm
+901 V
+71.084236 cm
+896 V
+71.551428 cm
+547 V
+71.551213 cm
+547 V
+71.698489 cm
+551 V
+71.929610 cm
+547 V
+72.048289 cm
+547 V
+72.180513 cm
+555 V
+72.387985 cm
+549 V
+72.792183 cm
+559 V
+73.151877 cm
+555 V
+73.545107 cm
+551 V
+73.953391 cm
+551 V
+254.477124 cm
+545 V
+254.633859 cm
+547 V
+254.456915 cm
+706 V
+254.343185 cm
+551 V
+254.380594 cm
+547 V
+254.531091 cm
+547 V
+254.448746 cm
+545 V
+254.665680 cm
+547 V
+254.915723 cm
+545 V
+254.898953 cm
+542 V
+No object detected within 100cm range.
+
+
+
+
+
+
+87.026575 cm
+IR value 551 V
+105.505032 cm
+IR value 845 V
+104.889708 cm
+IR value 855 V
+16.100792 cm
+IR value 881 V
+16.102296 cm
+IR value 867 V
+15.971362 cm
+IR value 959 V
+15.634675 cm
+IR value 1091 V
+15.366142 cm
+IR value 1177 V
+15.192209 cm
+IR value 1342 V
+15.189199 cm
+IR value 1545 V
+14.761782 cm
+IR value 1924 V
+14.809727 cm
+IR value 2158 V
+14.813166 cm
+IR value 2307 V
+14.859822 cm
+IR value 2067 V
+14.853586 cm
+IR value 1593 V
+14.899811 cm
+IR value 1327 V
+14.944316 cm
+IR value 969 V
+15.441821 cm
+IR value 865 V
+15.486111 cm
+IR value 831 V
+15.954593 cm
+IR value 768 V
+16.452314 cm
+IR value 800 V
+16.968309 cm
+IR value 951 V
+17.430555 cm
+IR value 903 V
+28.444487 cm
+IR value 979 V
+30.185329 cm
+IR value 922 V
+30.887943 cm
+IR value 824 V
+27.994496 cm
+IR value 1049 V
+27.944186 cm
+IR value 887 V
+28.928449 cm
+IR value 904 V
+27.809598 cm
+IR value 911 V
+52.070435 cm
+IR value 904 V
+23.240239 cm
+IR value 728 V
+7.997076 cm
+IR value 2227 V
+7.681674 cm
+IR value 2849 V
+7.634589 cm
+IR value 2899 V
+7.181803 cm
+IR value 2919 V
+7.134288 cm
+IR value 2925 V
+130.019355 cm
+IR value 2954 V
+313.599292 cm
+IR value 741 V
+257.223517 cm
+IR value 725 V
+298.711731 cm
+IR value 726 V
+313.624658 cm
+IR value 779 V
+269.440359 cm
+IR value 551 V
+16.404154 cm
+IR value 969 V
+7.334451 cm
+IR value 2043 V
+4.482069 cm
+IR value 3624 V
+5.162109 cm
+IR value 3729 V
+91.852426 cm
+IR value 3842 V
+211.044034 cm
+IR value 663 V
+180.221662 cm
+IR value 663 V
+89.626550 cm
+IR value 702 V
+58.845674 cm
+IR value 563 V
+58.635406 cm
+IR value 627 V
+58.150156 cm
+IR value 593 V
+57.982027 cm
+IR value 655 V
+57.883127 cm
+IR value 647 V
+57.800138 cm
+IR value 621 V
+57.572456 cm
+IR value 669 V
+57.569875 cm
+IR value 999 V
+57.558910 cm
+IR value 943 V
+57.314242 cm
+IR value 1015 V
+57.324776 cm
+IR value 1211 V
+57.320692 cm
+IR value 1023 V
+57.317037 cm
+IR value 1037 V
+57.436791 cm
+IR value 978 V
+57.582774 cm
+IR value 763 V
+57.570520 cm
+IR value 879 V
+57.579980 cm
+IR value 675 V
+57.884418 cm
+IR value 637 V
+57.925053 cm
+IR value 681 V
+58.221320 cm
+IR value 705 V
+58.431158 cm
+IR value 653 V
+58.481038 cm
+IR value 659 V
+58.981770 cm
+IR value 663 V
+59.389190 cm
+IR value 655 V
+59.812522 cm
+IR value 675 V
+60.751419 cm
+IR value 833 V
+197.599759 cm
+IR value 679 V
+195.030316 cm
+IR value 675 V
+180.751852 cm
+IR value 659 V
+256.158630 cm
+IR value 555 V
+262.785092 cm
+IR value 651 V
+256.124225 cm
+IR value 795 V
+229.781134 cm
+IR value 703 V
+252.589658 cm
+IR value 779 V
+178.468787 cm
+IR value 553 V
+202.477640 cm
+IR value 559 V
+169.757486 cm
+IR value 557 V
+169.648047 cm
+IR value 819 V
+169.478845 cm
+IR value 551 V
+169.588498 cm
+IR value 552 V
+Smallest object at 89 degrees, width: 1.13 cm, distance: 59.80 cm
+
+
+
+
+
+
+844.000000 cm
+IR value 849 V
+890.800000 cm
+IR value 841 V
+565.000000 cm
+IR value 560 V
+651.400000 cm
+IR value 699 V
+632.000000 cm
+IR value 563 V
+677.800000 cm
+IR value 707 V
+743.600000 cm
+IR value 873 V
+668.600000 cm
+IR value 711 V
+645.800000 cm
+IR value 873 V
+703.000000 cm
+IR value 899 V
+733.200000 cm
+IR value 747 V
+713.800000 cm
+IR value 595 V
+720.200000 cm
+IR value 671 V
+636.800000 cm
+IR value 661 V
+702.000000 cm
+IR value 631 V
+684.600000 cm
+IR value 661 V
+685.800000 cm
+IR value 729 V
+717.000000 cm
+IR value 721 V
+710.600000 cm
+IR value 727 V
+714.200000 cm
+IR value 707 V
+713.600000 cm
+IR value 691 V
+829.000000 cm
+IR value 897 V
+728.200000 cm
+IR value 689 V
+734.400000 cm
+IR value 689 V
+731.000000 cm
+IR value 719 V
+732.400000 cm
+IR value 769 V
+724.600000 cm
+IR value 751 V
+732.200000 cm
+IR value 735 V
+741.600000 cm
+IR value 729 V
+832.200000 cm
+IR value 866 V
+1122.200000 cm
+IR value 1209 V
+1012.200000 cm
+IR value 1027 V
+1197.400000 cm
+IR value 1213 V
+944.200000 cm
+IR value 919 V
+837.000000 cm
+IR value 811 V
+758.000000 cm
+IR value 751 V
+820.800000 cm
+IR value 691 V
+741.000000 cm
+IR value 713 V
+725.000000 cm
+IR value 747 V
+729.800000 cm
+IR value 729 V
+775.800000 cm
+IR value 715 V
+685.400000 cm
+IR value 690 V
+743.400000 cm
+IR value 729 V
+752.200000 cm
+IR value 870 V
+875.000000 cm
+IR value 905 V
+947.400000 cm
+IR value 1107 V
+777.400000 cm
+IR value 853 V
+712.400000 cm
+IR value 735 V
+746.000000 cm
+IR value 681 V
+666.400000 cm
+IR value 681 V
+677.600000 cm
+IR value 687 V
+695.600000 cm
+IR value 701 V
+706.400000 cm
+IR value 869 V
+647.000000 cm
+IR value 657 V
+691.800000 cm
+IR value 583 V
+555.200000 cm
+IR value 555 V
+594.600000 cm
+IR value 553 V
+849.000000 cm
+IR value 851 V
+752.200000 cm
+IR value 835 V
+697.000000 cm
+IR value 729 V
+667.800000 cm
+IR value 577 V
+764.200000 cm
+IR value 689 V
+635.600000 cm
+IR value 689 V
+777.000000 cm
+IR value 713 V
+564.600000 cm
+IR value 563 V
+651.400000 cm
+IR value 567 V
+699.800000 cm
+IR value 747 V
+565.400000 cm
+IR value 559 V
+638.200000 cm
+IR value 561 V
+642.600000 cm
+IR value 559 V
+599.000000 cm
+IR value 559 V
+564.400000 cm
+IR value 565 V
+599.000000 cm
+IR value 745 V
+563.800000 cm
+IR value 563 V
+565.600000 cm
+IR value 569 V
+565.200000 cm
+IR value 567 V
+605.400000 cm
+IR value 571 V
+621.200000 cm
+IR value 593 V
+729.800000 cm
+IR value 609 V
+749.600000 cm
+IR value 602 V
+714.600000 cm
+IR value 631 V
+661.000000 cm
+IR value 689 V
+684.200000 cm
+IR value 715 V
+695.400000 cm
+IR value 765 V
+724.200000 cm
+IR value 749 V
+678.600000 cm
+IR value 695 V
+718.600000 cm
+IR value 735 V
+725.200000 cm
+IR value 735 V
+697.600000 cm
+IR value 699 V
+636.800000 cm
+IR value 640 V
+637.000000 cm
+IR value 615 V
+619.200000 cm
+IR value 585 V
+620.400000 cm
+IR value 578 V
+590.400000 cm
+IR value 595 V
+620.600000 cm
+IR value 624 V
+675.800000 cm
+IR value 631 V
+663.000000 cm
+IR value 643 V
+735.600000 cm
+IR value 763 V
+801.400000 cm
+IR value 811 V
+875.000000 cm
+IR value 813 V
+856.400000 cm
+IR value 871 V
+850.800000 cm
+IR value 865 V
+862.800000 cm
+IR value 891 V
+862.000000 cm
+IR value 865 V
+870.600000 cm
+IR value 843 V
+863.400000 cm
+IR value 847 V
+878.400000 cm
+IR value 871 V
+868.600000 cm
+IR value 863 V
+811.800000 cm
+IR value 823 V
+883.200000 cm
+IR value 813 V
+853.800000 cm
+IR value 807 V
+812.200000 cm
+IR value 811 V
+828.200000 cm
+IR value 831 V
+832.800000 cm
+IR value 833 V
+1042.200000 cm
+IR value 1057 V
+908.200000 cm
+IR value 903 V
+1024.000000 cm
+IR value 921 V
+938.200000 cm
+IR value 927 V
+938.800000 cm
+IR value 938 V
+942.600000 cm
+IR value 943 V
+947.000000 cm
+IR value 927 V
+935.800000 cm
+IR value 938 V
+976.600000 cm
+IR value 951 V
+931.200000 cm
+IR value 923 V
+960.000000 cm
+IR value 921 V
+899.800000 cm
+IR value 925 V
+899.400000 cm
+IR value 899 V
+907.000000 cm
+IR value 903 V
+901.800000 cm
+IR value 903 V
+825.000000 cm
+IR value 839 V
+809.400000 cm
+IR value 941 V
+804.800000 cm
+IR value 793 V
+827.400000 cm
+IR value 927 V
+822.200000 cm
+IR value 777 V
+827.800000 cm
+IR value 795 V
+827.000000 cm
+IR value 927 V
+831.200000 cm
+IR value 939 V
+823.800000 cm
+IR value 939 V
+803.000000 cm
+IR value 803 V
+825.000000 cm
+IR value 805 V
+865.400000 cm
+IR value 843 V
+852.000000 cm
+IR value 871 V
+823.800000 cm
+IR value 799 V
+797.400000 cm
+IR value 779 V
+787.400000 cm
+IR value 755 V
+716.400000 cm
+IR value 743 V
+716.600000 cm
+IR value 723 V
+720.200000 cm
+IR value 719 V
+812.200000 cm
+IR value 679 V
+663.000000 cm
+IR value 635 V
+722.200000 cm
+IR value 655 V
+723.400000 cm
+IR value 697 V
+763.200000 cm
+IR value 720 V
+754.200000 cm
+IR value 893 V
+No object detected within 100cm range.
+
+
+
+
+
+
+664.600000 cm
+IR value 555 V
+630.200000 cm
+IR value 691 V
+719.800000 cm
+IR value 713 V
+669.200000 cm
+IR value 789 V
+659.000000 cm
+IR value 609 V
+565.000000 cm
+IR value 569 V
+565.400000 cm
+IR value 571 V
+567.400000 cm
+IR value 563 V
+564.800000 cm
+IR value 560 V
+923.200000 cm
+IR value 761 V
+566.400000 cm
+IR value 561 V
+743.000000 cm
+IR value 563 V
+561.800000 cm
+IR value 559 V
+563.400000 cm
+IR value 561 V
+561.800000 cm
+IR value 563 V
+561.800000 cm
+IR value 571 V
+568.200000 cm
+IR value 569 V
+563.800000 cm
+IR value 561 V
+560.800000 cm
+IR value 563 V
+634.400000 cm
+IR value 560 V
+561.000000 cm
+IR value 567 V
+562.400000 cm
+IR value 559 V
+563.400000 cm
+IR value 743 V
+598.200000 cm
+IR value 560 V
+600.400000 cm
+IR value 563 V
+562.800000 cm
+IR value 567 V
+808.200000 cm
+IR value 947 V
+895.400000 cm
+IR value 859 V
+782.800000 cm
+IR value 811 V
+596.600000 cm
+IR value 563 V
+562.000000 cm
+IR value 563 V
+564.800000 cm
+IR value 563 V
+594.000000 cm
+IR value 553 V
+595.400000 cm
+IR value 555 V
+900.000000 cm
+IR value 835 V
+1352.200000 cm
+IR value 1483 V
+1037.800000 cm
+IR value 1043 V
+1066.600000 cm
+IR value 1047 V
+1039.400000 cm
+IR value 1067 V
+865.400000 cm
+IR value 851 V
+833.800000 cm
+IR value 809 V
+845.400000 cm
+IR value 851 V
+638.200000 cm
+IR value 569 V
+612.800000 cm
+IR value 583 V
+559.800000 cm
+IR value 561 V
+563.200000 cm
+IR value 559 V
+561.000000 cm
+IR value 561 V
+635.800000 cm
+IR value 565 V
+562.600000 cm
+IR value 567 V
+595.800000 cm
+IR value 561 V
+633.800000 cm
+IR value 559 V
+560.000000 cm
+IR value 563 V
+564.000000 cm
+IR value 560 V
+649.000000 cm
+IR value 755 V
+1650.200000 cm
+IR value 1631 V
+1637.800000 cm
+IR value 1642 V
+1727.400000 cm
+IR value 1807 V
+1609.000000 cm
+IR value 1611 V
+1533.000000 cm
+IR value 1523 V
+691.400000 cm
+IR value 665 V
+631.400000 cm
+IR value 561 V
+558.600000 cm
+IR value 555 V
+557.400000 cm
+IR value 563 V
+555.000000 cm
+IR value 559 V
+557.200000 cm
+IR value 555 V
+591.000000 cm
+IR value 557 V
+575.200000 cm
+IR value 563 V
+552.200000 cm
+IR value 553 V
+552.200000 cm
+IR value 551 V
+655.600000 cm
+IR value 751 V
+588.600000 cm
+IR value 575 V
+704.200000 cm
+IR value 775 V
+603.600000 cm
+IR value 667 V
+621.800000 cm
+IR value 773 V
+628.400000 cm
+IR value 595 V
+656.400000 cm
+IR value 853 V
+707.200000 cm
+IR value 584 V
+554.600000 cm
+IR value 554 V
+557.800000 cm
+IR value 559 V
+670.800000 cm
+IR value 643 V
+683.400000 cm
+IR value 599 V
+634.400000 cm
+IR value 587 V
+682.200000 cm
+IR value 683 V
+754.200000 cm
+IR value 743 V
+949.400000 cm
+IR value 906 V
+1416.800000 cm
+IR value 1395 V
+1449.600000 cm
+IR value 1437 V
+1462.600000 cm
+IR value 1462 V
+1482.400000 cm
+IR value 1475 V
+1504.200000 cm
+IR value 1501 V
+1501.400000 cm
+IR value 1498 V
+No object detected within 100cm range.
+
+
+
+
+
+
+899.000000 mm
+IR value 551 V
+856.600000 mm
+IR value 859 V
+1038.600000 mm
+IR value 849 V
+824.600000 mm
+IR value 823 V
+921.400000 mm
+IR value 911 V
+1034.200000 mm
+IR value 1011 V
+1153.800000 mm
+IR value 1191 V
+1390.400000 mm
+IR value 1377 V
+1996.000000 mm
+IR value 1984 V
+2210.200000 mm
+IR value 2213 V
+2203.000000 mm
+IR value 2217 V
+2187.200000 mm
+IR value 2183 V
+1446.800000 mm
+IR value 1451 V
+1305.200000 mm
+IR value 1493 V
+1215.400000 mm
+IR value 1229 V
+1031.800000 mm
+IR value 959 V
+876.000000 mm
+IR value 899 V
+878.400000 mm
+IR value 827 V
+787.400000 mm
+IR value 785 V
+745.800000 mm
+IR value 722 V
+824.600000 mm
+IR value 747 V
+899.600000 mm
+IR value 1069 V
+1126.200000 mm
+IR value 943 V
+959.000000 mm
+IR value 967 V
+854.800000 mm
+IR value 873 V
+965.000000 mm
+IR value 1035 V
+933.800000 mm
+IR value 923 V
+948.200000 mm
+IR value 935 V
+981.600000 mm
+IR value 1139 V
+954.400000 mm
+IR value 923 V
+944.600000 mm
+IR value 963 V
+1121.200000 mm
+IR value 997 V
+1183.000000 mm
+IR value 1207 V
+2342.200000 mm
+IR value 2334 V
+3641.600000 mm
+IR value 3605 V
+3557.200000 mm
+IR value 3555 V
+3476.200000 mm
+IR value 3394 V
+3262.000000 mm
+IR value 3249 V
+3151.200000 mm
+IR value 3154 V
+2953.200000 mm
+IR value 3162 V
+2741.600000 mm
+IR value 2732 V
+2678.200000 mm
+IR value 2551 V
+2397.800000 mm
+IR value 2389 V
+2298.600000 mm
+IR value 2275 V
+2367.600000 mm
+IR value 2227 V
+2316.000000 mm
+IR value 2226 V
+2245.600000 mm
+IR value 2241 V
+2282.600000 mm
+IR value 2280 V
+2381.400000 mm
+IR value 2301 V
+2320.400000 mm
+IR value 2330 V
+2448.000000 mm
+IR value 2459 V
+2643.800000 mm
+IR value 2639 V
+2927.200000 mm
+IR value 2824 V
+3030.000000 mm
+IR value 3025 V
+3195.600000 mm
+IR value 3132 V
+3332.800000 mm
+IR value 3328 V
+3607.600000 mm
+IR value 3487 V
+3689.600000 mm
+IR value 3697 V
+2961.000000 mm
+IR value 2919 V
+1427.800000 mm
+IR value 1431 V
+1018.600000 mm
+IR value 1003 V
+988.800000 mm
+IR value 978 V
+979.400000 mm
+IR value 983 V
+932.200000 mm
+IR value 903 V
+875.800000 mm
+IR value 861 V
+795.200000 mm
+IR value 851 V
+567.400000 mm
+IR value 547 V
+549.800000 mm
+IR value 565 V
+553.600000 mm
+IR value 545 V
+1819.400000 mm
+IR value 1817 V
+1815.600000 mm
+IR value 1815 V
+1819.000000 mm
+IR value 1802 V
+1755.200000 mm
+IR value 1741 V
+1682.600000 mm
+IR value 1690 V
+1633.000000 mm
+IR value 1647 V
+1561.400000 mm
+IR value 1566 V
+1513.400000 mm
+IR value 1513 V
+1447.400000 mm
+IR value 1432 V
+1377.600000 mm
+IR value 1373 V
+1324.000000 mm
+IR value 1285 V
+1235.000000 mm
+IR value 1249 V
+1199.400000 mm
+IR value 1357 V
+1000.200000 mm
+IR value 1187 V
+695.800000 mm
+IR value 877 V
+560.600000 mm
+IR value 546 V
+550.800000 mm
+IR value 559 V
+548.800000 mm
+IR value 547 V
+680.800000 mm
+IR value 673 V
+629.600000 mm
+IR value 637 V
+713.400000 mm
+IR value 673 V
+564.000000 mm
+IR value 553 V
+Smallest object at 2 degrees, width: 0.00 cm, distance: 748.90 cm
+
+1032.200000 mm
+IR value 990 V
+995.600000 mm
+IR value 987 V
+984.600000 mm
+IR value 967 V
+1063.800000 mm
+IR value 987 V
+992.200000 mm
+IR value 987 V
+1037.000000 mm
+IR value 1007 V
+1038.800000 mm
+IR value 985 V
+1007.800000 mm
+IR value 1194 V
+1047.600000 mm
+IR value 1003 V
+1003.600000 mm
+IR value 1013 V
+1000.400000 mm
+IR value 990 V
+990.800000 mm
+IR value 987 V
+1063.600000 mm
+IR value 981 V
+978.200000 mm
+IR value 985 V
+983.800000 mm
+IR value 971 V
+976.400000 mm
+IR value 1181 V
+1047.600000 mm
+IR value 1155 V
+995.000000 mm
+IR value 975 V
+966.400000 mm
+IR value 937 V
+1026.200000 mm
+IR value 944 V
+983.200000 mm
+IR value 949 V
+928.200000 mm
+IR value 937 V
+968.000000 mm
+IR value 927 V
+913.800000 mm
+IR value 911 V
+906.200000 mm
+IR value 909 V
+896.600000 mm
+IR value 907 V
+890.200000 mm
+IR value 888 V
+885.800000 mm
+IR value 889 V
+877.200000 mm
+IR value 1065 V
+865.000000 mm
+IR value 847 V
+978.200000 mm
+IR value 871 V
+850.600000 mm
+IR value 835 V
+930.800000 mm
+IR value 857 V
+855.400000 mm
+IR value 863 V
+847.000000 mm
+IR value 835 V
+805.000000 mm
+IR value 808 V
+834.800000 mm
+IR value 791 V
+808.600000 mm
+IR value 809 V
+881.400000 mm
+IR value 1007 V
+842.400000 mm
+IR value 795 V
+836.600000 mm
+IR value 813 V
+793.400000 mm
+IR value 793 V
+793.800000 mm
+IR value 807 V
+787.400000 mm
+IR value 775 V
+834.000000 mm
+IR value 783 V
+785.200000 mm
+IR value 785 V
+776.000000 mm
+IR value 787 V
+925.400000 mm
+IR value 775 V
+1219.800000 mm
+IR value 1177 V
+1722.200000 mm
+IR value 1711 V
+1886.200000 mm
+IR value 1807 V
+1844.600000 mm
+IR value 1839 V
+1883.800000 mm
+IR value 1879 V
+1891.000000 mm
+IR value 1885 V
+1958.200000 mm
+IR value 1873 V
+1908.000000 mm
+IR value 1865 V
+1808.600000 mm
+IR value 1815 V
+1719.000000 mm
+IR value 1723 V
+1447.000000 mm
+IR value 1445 V
+996.200000 mm
+IR value 925 V
+803.000000 mm
+IR value 795 V
+764.600000 mm
+IR value 755 V
+770.000000 mm
+IR value 763 V
+741.800000 mm
+IR value 759 V
+819.400000 mm
+IR value 739 V
+787.400000 mm
+IR value 698 V
+718.200000 mm
+IR value 699 V
+690.600000 mm
+IR value 913 V
+697.800000 mm
+IR value 683 V
+805.000000 mm
+IR value 721 V
+640.000000 mm
+IR value 635 V
+648.000000 mm
+IR value 623 V
+700.200000 mm
+IR value 619 V
+646.200000 mm
+IR value 679 V
+705.600000 mm
+IR value 619 V
+631.800000 mm
+IR value 619 V
+697.600000 mm
+IR value 633 V
+728.600000 mm
+IR value 811 V
+684.400000 mm
+IR value 601 V
+555.600000 mm
+IR value 553 V
+742.800000 mm
+IR value 685 V
+698.600000 mm
+IR value 757 V
+705.800000 mm
+IR value 759 V
+555.000000 mm
+IR value 551 V
+555.400000 mm
+IR value 553 V
+553.800000 mm
+IR value 553 V
+553.600000 mm
+IR value 555 V
+554.200000 mm
+IR value 551 V
+553.000000 mm
+IR value 557 V
+552.600000 mm
+IR value 553 V
+556.600000 mm
+IR value 555 V
+Smallest object at 91 degrees, width: 27.25 cm, distance: 598.30 cm
+
